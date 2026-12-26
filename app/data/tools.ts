@@ -19,6 +19,7 @@ export function getSortedTools(tools: Tool[]): Tool[] {
 }
 
 export const tools: Tool[] = [
+    { id: "secret-redactor", name: "Secret Redactor", description: "Remove tokens, cookies and passwords from HAR files, cURL, logs and .env before sharing them or pasting into AI", icon: "ShieldCheck", category: "Security", isNew: true },
     { id: "code-editor", name: "Code Editor", description: "View, edit, and format code in any language", icon: "Code2", category: "Developer", isNew: true },
     { id: "json-formatter", name: "JSON Formatter", description: "Format, validate & beautify JSON instantly", icon: "Braces", category: "Developer" },
     { id: "curl-converter", name: "CURL Converter", description: "Convert CURL commands to any programming language", icon: "Terminal", category: "Developer", isNew: true },
@@ -88,7 +89,7 @@ export const tools: Tool[] = [
     { id: "iban-validator", name: "IBAN Validator", description: "Validate International Bank Account Numbers", icon: "Landmark", category: "Utility" },
     { id: "ascii-converter", name: "ASCII Converter", description: "Convert text to ASCII decimal codes", icon: "Binary", category: "Developer" },
     { id: "utm-builder", name: "UTM Builder", description: "Build Google Analytics campaign URLs", icon: "Link", category: "Content" },
-    { id: "meta-tags", name: "Meta Tag Generator", description: "Generate SEO meta tags for websites", icon: "Tag", category: "Content" },
+    { id: "meta-tags", name: "Meta Tag Generator", description: "Generate title, description, Open Graph and Twitter Card tags", icon: "Tag", category: "Content" },
     { id: "og-generator", name: "Open Graph Generator", description: "Create Open Graph meta tags for social sharing", icon: "Share2", category: "Content" },
     { id: "twitter-card", name: "Twitter Card Generator", description: "Create Twitter Card meta tags", icon: "Twitter", category: "Content" },
     { id: "aspect-ratio", name: "Aspect Ratio Calculator", description: "Calculate aspect ratios and dimensions", icon: "Box", category: "Design" },
@@ -114,9 +115,7 @@ export const tools: Tool[] = [
     { id: "fuel-calculator", name: "Fuel Cost Calculator", description: "Calculate trip fuel cost", icon: "Fuel", category: "Math" },
     { id: "pretty-print-url", name: "Pretty Print URL", description: "Format and beautify URLs for readability", icon: "Link", category: "Developer" },
     { id: "mock-data-generator", name: "Mock Data Generator", description: "Generate random JSON/CSV data for testing", icon: "Database", category: "Developer" },
-    { id: "cron-generator", name: "Cron Generator", description: "Generate cron schedule expressions easily", icon: "Clock", category: "Developer" },
     { id: "css-clip-path", name: "CSS Clip Path Generator", description: "Create custom shapes with CSS clip-path", icon: "Scissors", category: "Design" },
-    { id: "meta-generator", name: "Meta Tag Builder", description: "Generate SEO meta tags for your website", icon: "Tag", category: "Content" },
     { id: "api-docs", name: "API Documentation Builder", description: "Create beautiful API docs from cURL commands", icon: "FileText", category: "Developer", isNew: true },
     { id: "visual-database-designer", name: "Visual Schema Designer", description: "Visually design database schemas and export SQL", icon: "Database", category: "Developer", isNew: true },
 ];

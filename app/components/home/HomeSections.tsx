@@ -10,8 +10,7 @@ const CATEGORIES: ToolCategory[] = ["Developer", "Design", "Content", "Security"
 
 // Every tool that makes a network request with user input. Keep in sync when a tool gains or drops one.
 const NETWORK_TOOLS = [
-    { id: "curl-converter", sends: "Your cURL command", to: "our server, which converts it" },
-    { id: "api-docs", sends: "Your cURL command and test requests", to: "our server, and the API you're testing" },
+    { id: "api-docs", sends: "The test requests you run", to: "the API you're testing" },
     { id: "qr-generator", sends: "The text in the code", to: "api.qrserver.com" },
     { id: "deep-link-tester", sends: "The link, to draw its QR code", to: "api.qrserver.com" },
     { id: "code-editor", sends: "Your code, only when you press Run", to: "emkc.org" },

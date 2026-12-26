@@ -103,10 +103,11 @@ export async function generateMetadata({
             creator: "@sohanpaliyal",
         },
         robots: {
-            index: true,
+            // Only English is indexed; see app/data/seo.ts.
+            index: locale === routing.defaultLocale,
             follow: true,
             googleBot: {
-                index: true,
+                index: locale === routing.defaultLocale,
                 follow: true,
                 "max-video-preview": -1,
                 "max-image-preview": "large",

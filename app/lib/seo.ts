@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { tools } from '../data/tools';
-import { locales, routing } from '../../i18n/routing';
+import { isIndexable, seoTitles } from '../data/seo';
+import { routing } from '../../i18n/routing';
 import { Metadata } from 'next';
 
 const MAX_DESCRIPTION_LENGTH = 160;
@@ -19,14 +20,6 @@ export function localizedUrl(locale: string, path: string = ''): string {
 /** Prebuilt social preview image, generated at build time by app/og/[file]/route.tsx. */
 export function ogImage(id: string): string {
     return `${siteUrl}/og/${id}.png`;
-}
-
-/** Builds an `alternates.languages` map (+ x-default) for a given path across all locales. */
-export function hreflangAlternates(path: string = ''): Record<string, string> {
-    return {
-        ...Object.fromEntries(locales.map((loc) => [loc, localizedUrl(loc, path)])),
-        'x-default': localizedUrl(routing.defaultLocale, path),
-    };
 }
 
 export async function constructToolMetadata({
@@ -53,7 +46,9 @@ export async function constructToolMetadata({
         ? rawDescription.substring(0, MAX_DESCRIPTION_LENGTH - 3) + '...'
         : rawDescription;
 
-    const title = `${name} | DailyDevTools`;
+    // Google only indexes the English pages, so only they get search-specific titles.
+    const isEnglish = locale === routing.defaultLocale;
+    const title = `${(isEnglish && seoTitles[toolId]) || name} | DailyDevTools`;
     const canonical = localizedUrl(locale, `/tools/${toolId}`);
 
     // Construct Dynamic OG Image URL with parameters
@@ -66,9 +61,9 @@ export async function constructToolMetadata({
             template: "%s | DailyDevTools"
         },
         description: description,
+        ...(!isIndexable(toolId) && { robots: { index: false, follow: true } }),
         alternates: {
             canonical: canonical,
-            languages: hreflangAlternates(`/tools/${toolId}`),
         },
         openGraph: {
             title: name,

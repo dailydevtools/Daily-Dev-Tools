@@ -10,6 +10,21 @@ export interface ToolSEOData {
 }
 
 export const toolSEOContent: Record<string, ToolSEOData> = {
+  "secret-redactor": {
+    about: "A HAR file records everything your browser sent, including session cookies and Authorization headers. Anyone who opens it may be able to use your account until those expire. The same goes for a request copied as cURL, a server log or a .env file. This tool finds those values and swaps each one for a numbered placeholder, such as [REDACTED_JWT_1]. The same value always gets the same placeholder, so support staff or an AI assistant can still follow what happened. It runs in your browser and does not upload your text.",
+    howTo: [
+      "Open a .har, .env, .log or .json file, or paste a cURL command",
+      "Read the redacted version on the right and check that nothing private is left",
+      "Copy or download it, then share it or paste it into your AI assistant",
+      "Paste the assistant's answer at the bottom to put your real values back"
+    ],
+    faq: [
+      { q: "How do I remove cookies and tokens from a HAR file?", a: "Click Open file and choose the .har file. Cookie, Set-Cookie and Authorization headers, the cookies lists, API keys, JWTs and password fields are replaced. Download the result and attach that file instead of the original." },
+      { q: "What does it look for?", a: "Authorization and Cookie headers, cookies in HAR files, JWTs, private key blocks, passwords in URLs and curl -u, fields named password, secret, token or api_key, and key formats used by AWS, GitHub, GitLab, Google, Stripe, Slack, OpenAI, Anthropic, npm, Hugging Face and SendGrid. Emails and IPv4 addresses are optional." },
+      { q: "Can it miss something?", a: "Yes. It matches known patterns, so it can miss a secret with an unusual name, or personal details such as names and addresses in a response body. Always read the result before you share it." },
+      { q: "I already shared a file with a live token. What now?", a: "Sign out of that session or revoke the key straight away. Deleting the file or message is not enough, because someone may already have a copy." }
+    ]
+  },
   "json-formatter": {
     about: "JSON (JavaScript Object Notation) is the standard data interchange format for APIs, config files, and web apps. A JSON formatter takes raw, unreadable JSON strings and adds proper indentation, line breaks, and syntax highlighting so you can quickly understand data structures. DailyDevTools' JSON Formatter validates your JSON in real-time, highlights syntax errors with precise line numbers, and supports tree-view navigation for deeply nested objects — all without sending your data to any server.",
     howTo: [
@@ -981,17 +996,17 @@ export const toolSEOContent: Record<string, ToolSEOData> = {
     ]
   },
   "meta-tags": {
-    about: "HTML meta tags in the head section control how your page appears in search results and when shared on social media. The title tag, meta description, Open Graph tags (og:title, og:image), and Twitter Card tags determine your click-through rate from search and your link preview on social platforms. DailyDevTools' Meta Tags Preview shows how your tags will look in Google search results, Facebook, Twitter/X, and LinkedIn.",
+    about: "HTML meta tags in the document head control how search engines index your page, how browsers render it, and how it appears when shared. Beyond og:title and description, there are viewport, charset, theme-color, canonical, robots, and many other important tags. DailyDevTools' Meta Tag Generator creates a complete, production-ready head section with all recommended meta tags for any website.",
     howTo: [
-      "Enter your page URL or manually fill in the title, description, and image URL fields",
-      "Preview how your page appears in Google search results (title + URL + description snippet)",
-      "Check the social media previews: Facebook link card, Twitter/X card, and LinkedIn post",
-      "Copy the complete HTML meta tag block to paste into your page's head section"
+      "Fill in your page title, description, keywords, author, and canonical URL",
+      "Set social media tags: Open Graph title, description, image for Facebook/LinkedIn",
+      "Add Twitter Card settings, viewport configuration, and robots directives",
+      "Click Copy HTML to get the complete head meta tag block ready to paste into your page"
     ],
     faq: [
-      { q: "What is the ideal meta description length?", a: "Google truncates meta descriptions at approximately 155–160 characters on desktop and 120 characters on mobile. Write your most important information in the first 120 characters. Descriptions longer than 160 characters are cut off with an ellipsis." },
-      { q: "What happens if I don't set Open Graph tags?", a: "Without OG tags, social media platforms try to infer the title, description, and image from the page content, often with poor results — a random image, the wrong title, or no preview at all. Always set og:title, og:description, and og:image." },
-      { q: "Do meta keywords still affect SEO?", a: "No. Google has ignored the meta keywords tag since 2009, and Bing also gives it no weight. Focus on title tags, meta descriptions, and quality content rather than keyword stuffing in meta tags." }
+      { q: "What are the most important meta tags for SEO?", a: "The most impactful: title tag (in head, not a meta tag), meta description (affects CTR but not ranking directly), canonical URL (prevents duplicate content penalties), and Open Graph tags (improves click-through from social). Viewport meta is essential for mobile." },
+      { q: "What does the robots meta tag do?", a: "The robots meta tag (or X-Robots-Tag HTTP header) controls crawler behavior per page. Common values: index/noindex (whether to index the page), follow/nofollow (whether to follow links). Use noindex for duplicate content, admin pages, and thank-you pages." },
+      { q: "Should I use the meta keywords tag?", a: "No. Meta keywords have been ignored by Google since 2009 and give no SEO benefit. They may even help competitors identify your target keywords. Omit them entirely from your meta tag setup." }
     ]
   },
   "og-generator": {
@@ -1344,20 +1359,6 @@ export const toolSEOContent: Record<string, ToolSEOData> = {
       { q: "What is the difference between mock data and seed data?", a: "Seed data is a fixed, deterministic dataset loaded once to initialize a database (e.g., admin user, default categories). Mock data is randomly generated for testing different scenarios. Both are important — seeds for consistent setup, mocks for varied test cases." }
     ]
   },
-  "cron-generator": {
-    about: "Cron expressions schedule automated tasks in Linux, cloud functions (AWS Lambda, Google Cloud Scheduler), CI/CD pipelines, and application frameworks (Spring, Quartz). DailyDevTools' Cron Expression Generator builds valid cron expressions for any schedule — with support for both standard 5-field Unix cron and extended 6-field expressions (with seconds) used by Spring and AWS EventBridge.",
-    howTo: [
-      "Select a preset schedule or choose Custom to build manually",
-      "Set each field: seconds (optional), minutes, hours, day of month, month, day of week",
-      "Read the human-readable description to confirm the schedule is correct",
-      "Preview the next 10 execution times to verify timing before deployment"
-    ],
-    faq: [
-      { q: "What is the difference between crontab and Spring/Quartz cron?", a: "Standard Unix cron uses 5 fields: minute hour day month weekday. Spring and Quartz use 6 fields with seconds as the first field: second minute hour day month weekday. AWS EventBridge uses a slightly different 6-field format." },
-      { q: "How do I run a job on the last day of every month?", a: "In standard cron: 0 0 28-31 * * paired with a script that checks if tomorrow is month 1. Some cron implementations support the L (last) special character: 0 0 L * * for the last day of the month." },
-      { q: "What does '*/5' mean in a cron expression?", a: "The */ step syntax means 'every N units starting from the minimum value'. */5 in the minutes field means every 5 minutes (0, 5, 10, 15...55). */2 in the hours field means every 2 hours (0, 2, 4...22)." }
-    ]
-  },
   "css-clip-path": {
     about: "CSS clip-path creates complex shapes by clipping elements to polygons, circles, ellipses, and inset rectangles — used for hero section shapes, image masks, creative card designs, and geometric layouts. Writing clip-path polygon coordinates by hand is practically impossible. DailyDevTools' CSS Clip-Path Generator provides a drag-and-drop point editor with live preview and instant CSS output.",
     howTo: [
@@ -1370,20 +1371,6 @@ export const toolSEOContent: Record<string, ToolSEOData> = {
       { q: "What is CSS clip-path used for?", a: "clip-path hides parts of an element outside the defined shape. Common uses: diagonal section dividers, circular image masks, hexagonal card grids, creative hero shapes, and SVG-style geometric effects without SVG markup." },
       { q: "Is clip-path well supported across browsers?", a: "Yes. clip-path with basic shapes (circle, ellipse, polygon, inset) is supported in all modern browsers. The path() function using SVG path strings has slightly lower support. Always test in Safari as it has historically had some quirks." },
       { q: "What is the difference between clip-path and mask?", a: "clip-path applies a shape mask where only the defined area is visible. CSS mask is more powerful — it uses an image or gradient to control which parts show (grayscale mask where white is visible, black is hidden). Use clip-path for shapes, mask for gradient and image-based effects." }
-    ]
-  },
-  "meta-generator": {
-    about: "HTML meta tags in the document head control how search engines index your page, how browsers render it, and how it appears when shared. Beyond og:title and description, there are viewport, charset, theme-color, canonical, robots, and many other important tags. DailyDevTools' Meta Tag Generator creates a complete, production-ready head section with all recommended meta tags for any website.",
-    howTo: [
-      "Fill in your page title, description, keywords, author, and canonical URL",
-      "Set social media tags: Open Graph title, description, image for Facebook/LinkedIn",
-      "Add Twitter Card settings, viewport configuration, and robots directives",
-      "Click Copy HTML to get the complete head meta tag block ready to paste into your page"
-    ],
-    faq: [
-      { q: "What are the most important meta tags for SEO?", a: "The most impactful: title tag (in head, not a meta tag), meta description (affects CTR but not ranking directly), canonical URL (prevents duplicate content penalties), and Open Graph tags (improves click-through from social). Viewport meta is essential for mobile." },
-      { q: "What does the robots meta tag do?", a: "The robots meta tag (or X-Robots-Tag HTTP header) controls crawler behavior per page. Common values: index/noindex (whether to index the page), follow/nofollow (whether to follow links). Use noindex for duplicate content, admin pages, and thank-you pages." },
-      { q: "Should I use the meta keywords tag?", a: "No. Meta keywords have been ignored by Google since 2009 and give no SEO benefit. They may even help competitors identify your target keywords. Omit them entirely from your meta tag setup." }
     ]
   },
   "api-docs": {

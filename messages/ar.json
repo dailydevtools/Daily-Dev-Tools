@@ -77,6 +77,10 @@
     "terms": "شروط"
   },
   "Tools": {
+    "secret-redactor": {
+      "name": "Secret Redactor",
+      "description": "Remove tokens, cookies and passwords from HAR files, cURL, logs and .env before sharing them or pasting into AI"
+    },
     "json-formatter": {
       "name": "منسق JSON",
       "description": "تنسيق والتحقق وتجميل JSON فوراً"
@@ -453,17 +457,9 @@
       "name": "Online Code Editor",
       "description": "Write, edit, and format code with syntax highlighting"
     },
-    "cron-generator": {
-      "name": "Cron Generator",
-      "description": "Generate cron schedule expressions easily"
-    },
     "css-clip-path": {
       "name": "CSS Clip Path Generator",
       "description": "Create custom shapes with CSS clip-path"
-    },
-    "meta-generator": {
-      "name": "Meta Tag Builder",
-      "description": "Generate SEO meta tags for your website"
     },
     "curl-converter": {
       "name": "CURL Converter",

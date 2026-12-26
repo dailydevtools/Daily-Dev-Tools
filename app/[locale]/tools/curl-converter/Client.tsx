@@ -13,7 +13,6 @@ const languages: { value: TargetLanguage; label: string }[] = [
     { value: 'python', label: 'Python (requests)' },
     { value: 'javascript', label: 'JavaScript (fetch)' },
     { value: 'node', label: 'Node.js (fetch)' },
-    { value: 'node-request', label: 'Node.js (request)' },
     { value: 'go', label: 'Go' },
     { value: 'php', label: 'PHP (requests)' },
     { value: 'java', label: 'Java' },
@@ -61,8 +60,8 @@ export default function CurlConverterClient() {
             try {
                 const result = await convertCurl(input, language);
                 setOutput(result);
-            } catch (e: any) {
-                setOutput(`Error: ${e.message}`);
+            } catch (e) {
+                setOutput(`Error: ${e instanceof Error ? e.message : e}`);
             } finally {
                 setIsConverting(false);
             }

@@ -1,3 +1,7 @@
 /chmod-calculator /tools/chmod-calculator 301
+/tools/cron-generator /tools/crontab-generator 301
+/tools/meta-generator /tools/meta-tags 301
 /en / 301
 /en/* /:splat 301
+/:locale/tools/cron-generator /:locale/tools/crontab-generator 301
+/:locale/tools/meta-generator /:locale/tools/meta-tags 301

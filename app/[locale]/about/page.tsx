@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Shield, Zap, Code, Heart } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { ogImage, localizedUrl, hreflangAlternates } from '../../lib/seo';
+import { ogImage, localizedUrl } from '../../lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -17,7 +17,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         description,
         alternates: {
             canonical: canonical,
-            languages: hreflangAlternates('/about'),
         },
         openGraph: {
             title,

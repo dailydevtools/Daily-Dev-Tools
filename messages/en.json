@@ -182,6 +182,10 @@
     "thanks": "Thanks for helping make DailyDevTools better ❤️"
   },
   "Tools": {
+    "secret-redactor": {
+      "name": "Secret Redactor",
+      "description": "Remove tokens, cookies and passwords from HAR files, cURL, logs and .env before sharing them or pasting into AI"
+    },
     "json-formatter": {
       "name": "JSON Formatter",
       "description": "Format, validate & beautify JSON instantly"
@@ -452,7 +456,7 @@
     },
     "meta-tags": {
       "name": "Meta Tag Generator",
-      "description": "Generate SEO meta tags for websites"
+      "description": "Generate title, description, Open Graph and Twitter Card tags"
     },
     "og-generator": {
       "name": "Open Graph Generator",
@@ -554,17 +558,9 @@
       "name": "Mock Data Generator",
       "description": "Generate random JSON/CSV data"
     },
-    "cron-generator": {
-      "name": "Cron Generator",
-      "description": "Generate cron schedule expressions easily"
-    },
     "css-clip-path": {
       "name": "CSS Clip Path Generator",
       "description": "Create custom shapes with CSS clip-path"
-    },
-    "meta-generator": {
-      "name": "Meta Tag Builder",
-      "description": "Generate SEO meta tags for your website"
     },
     "code-editor": {
       "name": "Online Code Editor",

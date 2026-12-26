@@ -118,7 +118,7 @@ export default function App() {
                     <div className="no-results-icon">
                         <SearchIcon size={32} />
                     </div>
-                    <p className="no-results-text">No tools found matching "{searchQuery}"</p>
+                    <p className="no-results-text">No tools found matching &quot;{searchQuery}&quot;</p>
                     <button className="clear-search-btn" onClick={() => setSearchQuery('')}>
                         Clear search
                     </button>
@@ -126,7 +126,7 @@ export default function App() {
             )}
 
             <footer className="footer">
-                <a href="https://dailydev.tools/en" target="_blank" rel="noopener noreferrer" className="footer-link">
+                <a href="https://www.dailydev.tools" target="_blank" rel="noopener noreferrer" className="footer-link">
                     <ExternalLinkIcon /> DailyDev.Tools
                 </a>
                 <a href="https://buymeacoffee.com/sohanpaliyal" target="_blank" rel="noopener noreferrer" className="coffee-link" title="Buy me a coffee">

@@ -4,7 +4,7 @@ import Workbench from "../components/home/Workbench";
 import { Closing, Extensions, OpenSource, PrivacyLedger, ToolIndex } from "../components/home/HomeSections";
 import styles from "../components/home/home.module.css";
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { ogImage, localizedUrl, hreflangAlternates } from '../lib/seo';
+import { ogImage, localizedUrl } from '../lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -22,7 +22,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         description,
         alternates: {
             canonical: canonical,
-            languages: hreflangAlternates(),
         },
         openGraph: {
             title,

@@ -6,7 +6,7 @@ import BlogSchema from "../../../components/BlogSchema";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import BlogPostContent from "./BlogPostContent";
 import { routing } from "@/i18n/routing";
-import { ogImage, localizedUrl, hreflangAlternates } from "../../../lib/seo";
+import { ogImage, localizedUrl } from "../../../lib/seo";
 
 interface Props {
     params: Promise<{ slug: string; locale: string }>;
@@ -63,7 +63,6 @@ export async function generateMetadata({ params }: Props) {
         },
         alternates: {
             canonical: canonical,
-            languages: hreflangAlternates(`/blog/${post.slug}`),
         },
     };
 }
