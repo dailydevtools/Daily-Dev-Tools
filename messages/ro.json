@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Datele pe care le colectăm",
-        "content": "Nu colectăm conținut. Folosim Google Analytics pentru statistici de utilizare."
+        "content": "Nu colectăm conținut. Folosim Cloudflare Web Analytics pentru statistici de utilizare."
       },
       "cookies": {
         "title": "4. Cookie-uri",

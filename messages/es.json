@@ -536,7 +536,7 @@
       },
       "dataCollection": {
         "title": "3. Datos que recopilamos",
-        "content": "No recopilamos contenido. Utilizamos Google Analytics para estadísticas de uso."
+        "content": "No recopilamos contenido. Utilizamos Cloudflare Web Analytics para estadísticas de uso."
       },
       "cookies": {
         "title": "4. Galletas",

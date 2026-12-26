@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Dữ liệu chúng tôi thu thập",
-        "content": "Chúng tôi không thu thập nội dung. Chúng tôi sử dụng Google Analytics để thống kê việc sử dụng."
+        "content": "Chúng tôi không thu thập nội dung. Chúng tôi sử dụng Cloudflare Web Analytics để thống kê việc sử dụng."
       },
       "cookies": {
         "title": "4. Cookie",

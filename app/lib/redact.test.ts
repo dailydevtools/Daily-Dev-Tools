@@ -12,6 +12,10 @@ const cases: [string, string[], string[]][] = [
     [`{"password":"p w d!","max_tokens":4096,"token_type":"bearer","id":12345678901234567890}`, ["p w d!"], ["4096", `"token_type":"bearer"`, "12345678901234567890"]],
     [`"text":"{\\"access_token\\":\\"abc-escaped\\",\\"ok\\":true}"`, ["abc-escaped"], [`\\"ok\\":true`]],
     [`{"headers":[{"name":"Authorization","value":"Basic Zm9vOmJhcg=="},{"name":"Accept","value":"*/*"},{"name":"set-cookie","value":"q=\\"x\\"; Path=/"}],"cookies":[{"name":"theme","value":"cookieval1"}]}`, ["Zm9vOmJhcg==", "Path=/", "cookieval1"], ["*/*", `"theme"`]],
+    // OAuth sign-in in a HAR: the same secret shows up in the URL, the parsed query and the body.
+    [`{"url":"https://a.io/cb?code=oauth1&page=2","queryString":[{"name":"code","value":"oauth1"},{"name":"page","value":"2"}],"headers":[{"name":"x-session","value":"sess2"},{"name":"X-XSRF-TOKEN","value":"xsrf3"}],"text":"{\\"otp\\":\\"445566\\",\\"country_code\\":\\"IN\\"}"}`, ["oauth1", "sess2", "xsrf3", "445566"], ["page=2", `"name":"page","value":"2"`, "IN"]],
+    ["code_verifier=ver1fier&SAMLResponse=PHNhbWw", ["ver1fier", "PHNhbWw"], []],
+    ["laptop: 15 inch, status code: 200, unicode=yes", [], ["15 inch", "200", "unicode=yes"]],
     ["2026-01-01 login ann@corp.com from 10.2.3.4 key AKIAIOSFODNN7EXAMPLE", ["ann@corp.com", "10.2.3.4", "AKIAIOSFODNN7EXAMPLE"], ["2026-01-01 login"]],
     ["-----BEGIN RSA PRIVATE KEY-----\nMIIabc\n-----END RSA PRIVATE KEY-----", ["MIIabc"], []],
     ["const token = process.env.TOKEN; API_KEY=$KEY; host 127.0.0.1", [], ["process.env.TOKEN", "$KEY", "127.0.0.1"]],

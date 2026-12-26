@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Topladığımız Veriler",
-        "content": "İçerik toplamıyoruz. Kullanım istatistikleri için Google Analytics kullanıyoruz."
+        "content": "İçerik toplamıyoruz. Kullanım istatistikleri için Cloudflare Web Analytics kullanıyoruz."
       },
       "cookies": {
         "title": "4. Çerezler",

@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Data, která shromažďujeme",
-        "content": "Neshromažďujeme obsah. Pro statistiky používání využíváme Google Analytics."
+        "content": "Neshromažďujeme obsah. Pro statistiky používání využíváme Cloudflare Web Analytics."
       },
       "cookies": {
         "title": "4. Soubory cookie",

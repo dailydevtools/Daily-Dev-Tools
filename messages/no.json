@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Data vi samler inn",
-        "content": "Vi samler ikke inn innhold. Vi bruker Google Analytics for bruksstatistikk."
+        "content": "Vi samler ikke inn innhold. Vi bruker Cloudflare Web Analytics for bruksstatistikk."
       },
       "cookies": {
         "title": "4. Informasjonskapsler",

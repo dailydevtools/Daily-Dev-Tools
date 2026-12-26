@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Erfasste Daten",
-        "content": "Wir sammeln keine Inhalte. Wir verwenden Google Analytics für Nutzungsstatistiken."
+        "content": "Wir sammeln keine Inhalte. Wir verwenden Cloudflare Web Analytics für Nutzungsstatistiken."
       },
       "cookies": {
         "title": "4. Cookies",

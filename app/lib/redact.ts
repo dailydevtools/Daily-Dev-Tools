@@ -4,8 +4,8 @@ export interface Redaction { placeholder: string; value: string; type: string }
 
 // Bounded or literal-first patterns only: HAR files hold megabytes of base64, and a leading
 // `[\w-]*` would make these quadratic.
-const KEY = String.raw`(?:pass(?:word|wd|phrase)?|secret|token|api[_-]?key|access[_-]?key(?:[_-]?id)?|secret[_-]?key|private[_-]?key|credentials?|session[_-]?id|jsessionid|phpsessid)`;
-const HEADER = String.raw`(?:(?:proxy-)?authorization|(?:set-)?cookie|[\w-]{0,40}${KEY})`;
+const KEY = String.raw`(?:pass(?:word|wd|phrase)?|secret|token|api[_-]?key|access[_-]?key(?:[_-]?id)?|secret[_-]?key|private[_-]?key|credentials?|session[_-]?id|session|jsessionid|phpsessid|[cx]srf|otp|passcode|saml(?:response|request)|assertion|verifier)`;
+const HEADER = String.raw`(?:(?:proxy-)?authorization|(?:set-)?cookie|[\w-]{0,40}${KEY}|(?:x-)?auth|code|sig|signature|sid|x-amz-(?:signature|credential))`;
 const STR = String.raw`(?:[^"\\]|\\.)`;
 
 // Group 1 is kept, group 2 is the secret. Broad rules run first so a cookie becomes one placeholder.
@@ -23,7 +23,7 @@ const RULES: [type: string, pattern: RegExp][] = [
     ["SECRET", new RegExp(String.raw`(${KEY}\\*["']?\s*[:=]\s*\\*")([^"\\\r\n]+)`, "gi")],
     ["SECRET", new RegExp(String.raw`(${KEY}\\*["']?\s*[:=]\s*\\*')([^'\\\r\n]+)`, "gi")],
     ["SECRET", new RegExp(String.raw`(${KEY}["']?[ \t]*[:=][ \t]*)([^\s"'\\&;,(){}\[\]]+)`, "gi")],
-    ["SECRET", /([?&](?:key|sig|signature|code|x-amz-signature|x-amz-credential)=)([^&\s"'\\]+)/gi],
+    ["SECRET", /([?&](?:key|auth|sid|sig|signature|code|x-amz-signature|x-amz-credential)=)([^&\s"'\\]+)/gi],
 ];
 const PERSONAL: typeof RULES = [
     ["EMAIL", /()(\b[\w.+-]{1,64}@[\w-]{1,63}(?:\.[\w-]{1,63}){1,5}\b)/g],

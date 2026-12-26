@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Az általunk gyűjtött adatok",
-        "content": "Nem gyűjtünk tartalmat. A használati statisztikákhoz a Google Analytics szolgáltatást használjuk."
+        "content": "Nem gyűjtünk tartalmat. A használati statisztikákhoz a Cloudflare Web Analytics szolgáltatást használjuk."
       },
       "cookies": {
         "title": "4. Cookie-k",

@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. 当社が収集するデータ",
-        "content": "私たちはコンテンツを収集しません。使用状況統計には Google Analytics を使用します。"
+        "content": "私たちはコンテンツを収集しません。使用状況統計には Cloudflare Web Analytics を使用します。"
       },
       "cookies": {
         "title": "4. クッキー",

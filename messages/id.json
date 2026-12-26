@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Data yang Kami Kumpulkan",
-        "content": "Kami tidak mengumpulkan konten. Kami menggunakan Google Analytics untuk statistik penggunaan."
+        "content": "Kami tidak mengumpulkan konten. Kami menggunakan Cloudflare Web Analytics untuk statistik penggunaan."
       },
       "cookies": {
         "title": "4. Kue",

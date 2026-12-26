@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Gegevens die we verzamelen",
-        "content": "Wij verzamelen geen inhoud. Voor gebruiksstatistieken gebruiken wij Google Analytics."
+        "content": "Wij verzamelen geen inhoud. Voor gebruiksstatistieken gebruiken wij Cloudflare Web Analytics."
       },
       "cookies": {
         "title": "4. Koekjes",

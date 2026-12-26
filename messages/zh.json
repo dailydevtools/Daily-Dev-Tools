@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. 我们收集的数据",
-        "content": "我们不收集内容。我们使用 Google Analytics 进行使用统计。"
+        "content": "我们不收集内容。我们使用 Cloudflare Web Analytics 进行使用统计。"
       },
       "cookies": {
         "title": "4. 饼干",

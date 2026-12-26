@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Данные, которые мы собираем",
-        "content": "Мы не собираем контент. Мы используем Google Analytics для статистики использования."
+        "content": "Мы не собираем контент. Мы используем Cloudflare Web Analytics для статистики использования."
       },
       "cookies": {
         "title": "4. Файлы cookie",

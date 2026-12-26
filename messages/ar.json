@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. البيانات التي نجمعها",
-        "content": "نحن لا نجمع المحتوى. نستخدم Google Analytics لإحصائيات الاستخدام."
+        "content": "نحن لا نجمع المحتوى. نستخدم Cloudflare Web Analytics لإحصائيات الاستخدام."
       },
       "cookies": {
         "title": "4. ملفات تعريف الارتباط (Cookies)",

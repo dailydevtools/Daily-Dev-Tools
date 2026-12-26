@@ -155,7 +155,7 @@
     },
     "cta": {
       "title": "Ready to boost your productivity?",
-      "text": "Start using our developer tools for free. No signup required, no data collected, just pure productivity.",
+      "text": "Start using our developer tools for free. No signup required, just pure productivity.",
       "button": "Get Started Free",
       "feedbackText": "Have an idea or found a bug? Your feedback drives what we build next.",
       "feedbackButton": "Share Feedback"
@@ -645,15 +645,15 @@
     "sections": {
       "localProcessing": {
         "title": "2. How Our Tools Work (Local Processing)",
-        "content": "Most importantly: The tools run entirely in your browser. Data never leaves your device."
+        "content": "Most tools run entirely in your browser, and what you paste into them never leaves your device. A few need an outside service to work: Code Editor sends your code to Piston to run it, QR Generator and Deep Link Tester send the text to qrserver.com to draw the code, DNS Lookup asks Cloudflare, My IP asks ipapi.co, and API tools call the addresses you enter."
       },
       "dataCollection": {
         "title": "3. Data We Collect",
-        "content": "We do not collect content. We use Google Analytics for usage stats."
+        "content": "We do not collect content. We use Cloudflare Web Analytics for usage stats."
       },
       "cookies": {
         "title": "4. Cookies",
-        "content": "We use cookies for analytics and local preferences."
+        "content": "Our analytics do not use cookies. Preferences such as your theme and language are saved in your browser."
       },
       "thirdParty": {
         "title": "5. Third-Party Links",
@@ -1993,8 +1993,8 @@
     "heroTitleHighlight": "Privacy",
     "heroSubtitle": "DailyDevTools was built with a simple mission: proper developer tools shouldn't require a server round-trip.",
     "clientSide": {
-      "title": "100% Client-Side",
-      "content": "When you paste your JSON, SQL, or identifying data into DailyDevTools, it never leaves your browser. We use modern JavaScript APIs to process everything on your device. This means your data is safe, secure, and never logged on our servers (because we don't even see it)."
+      "title": "Runs in Your Browser",
+      "content": "When you paste JSON, SQL or logs into DailyDevTools, they are processed on your device and never reach our servers. A few tools, such as Code Editor and DNS Lookup, need an outside service. The privacy policy lists each one."
     },
     "fast": {
       "title": "Lightning Fast",

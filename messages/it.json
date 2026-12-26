@@ -515,7 +515,7 @@
       },
       "dataCollection": {
         "title": "3. Dati che Raccogliamo",
-        "content": "Non raccogliamo contenuti. Utilizziamo Google Analytics per le statistiche di utilizzo."
+        "content": "Non raccogliamo contenuti. Utilizziamo Cloudflare Web Analytics per le statistiche di utilizzo."
       },
       "cookies": {
         "title": "4. Cookie",
