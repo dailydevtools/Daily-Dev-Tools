@@ -59,14 +59,14 @@
       "title": "Ești gata să îți crești productivitatea?",
       "text": "Începe să folosești instrumentele noastre pentru dezvoltatori gratuit. Fără înregistrare, fără colectare de date.",
       "button": "Începe Gratuit",
-      "feedbackText": "[ro] Have an idea or found a bug? Your feedback drives what we build next.",
-      "feedbackButton": "[ro] Share Feedback"
+      "feedbackText": "Have an idea or found a bug? Your feedback drives what we build next.",
+      "feedbackButton": "Share Feedback"
     },
     "openTool": "Deschide instrument",
     "noResults": "Nu s-au găsit instrumente care să se potrivească cu",
     "clearFilters": "Șterge filtrele",
-    "exploreButton": "[ro] Explore Tools",
-    "starOnGithub": "[ro] Star on GitHub"
+    "exploreButton": "Explore Tools",
+    "starOnGithub": "Star on GitHub"
   },
   "Footer": {
     "builtWith": "Construit cu ❤️ de",
@@ -446,36 +446,36 @@
       "description": "Formatați și înfrumusețați adresele URL pentru lizibilitate"
     },
     "mock-data-generator": {
-      "name": "[ro] Mock Data Generator",
-      "description": "[ro] Generate random JSON/CSV data"
+      "name": "Mock Data Generator",
+      "description": "Generate random JSON/CSV data"
     },
     "code-editor": {
-      "name": "[ro] Online Code Editor",
-      "description": "[ro] Write, edit, and format code with syntax highlighting"
+      "name": "Online Code Editor",
+      "description": "Write, edit, and format code with syntax highlighting"
     },
     "cron-generator": {
-      "name": "[ro] Cron Generator",
-      "description": "[ro] Generate cron schedule expressions easily"
+      "name": "Cron Generator",
+      "description": "Generate cron schedule expressions easily"
     },
     "css-clip-path": {
-      "name": "[ro] CSS Clip Path Generator",
-      "description": "[ro] Create custom shapes with CSS clip-path"
+      "name": "CSS Clip Path Generator",
+      "description": "Create custom shapes with CSS clip-path"
     },
     "meta-generator": {
-      "name": "[ro] Meta Tag Builder",
-      "description": "[ro] Generate SEO meta tags for your website"
+      "name": "Meta Tag Builder",
+      "description": "Generate SEO meta tags for your website"
     },
     "curl-converter": {
-      "name": "[ro] CURL Converter",
-      "description": "[ro] Convert CURL commands to Python, JavaScript, Go and more"
+      "name": "CURL Converter",
+      "description": "Convert CURL commands to Python, JavaScript, Go and more"
     },
     "api-docs": {
-      "name": "[ro] API Documentation Builder",
-      "description": "[ro] Create beautiful API docs from cURL commands"
+      "name": "API Documentation Builder",
+      "description": "Create beautiful API docs from cURL commands"
     },
     "visual-database-designer": {
-      "name": "[ro] Visual Schema Designer",
-      "description": "[ro] Visually design database schemas and export SQL"
+      "name": "Visual Schema Designer",
+      "description": "Visually design database schemas and export SQL"
     }
   },
   "Terms": {
@@ -570,7 +570,7 @@
       "convert": "Convertit",
       "validate": "Valida",
       "resultPlaceholder": "Rezultatul va apărea aici...",
-      "swap": "[ro] Swap"
+      "swap": "Swap"
     },
     "Base64Encoder": {
       "encode": "Codifica",
@@ -688,8 +688,8 @@
       "editor": "Editor",
       "preview": "Previzualizare",
       "inputPlaceholder": "Introdu Markdown aici...",
-      "inputLabel": "[ro] Editor",
-      "previewLabel": "[ro] Live Preview"
+      "inputLabel": "Editor",
+      "previewLabel": "Live Preview"
     },
     "TextDiff": {
       "original": "Textul original",
@@ -713,7 +713,7 @@
       "paragraphs": "Paragrafe",
       "generate": "Genera",
       "copy": "Copie",
-      "copyText": "[ro] Copy Text"
+      "copyText": "Copy Text"
     },
     "GradientGenerator": {
       "angle": "Unghi",
@@ -987,8 +987,8 @@
       "csvInput": "Intrare CSV",
       "jsonOutput": "Ieșire JSON",
       "csvOutput": "Ieșire CSV",
-      "minifyOutput": "[ro] Minify Output",
-      "parseNumbers": "[ro] Parse Numbers"
+      "minifyOutput": "Minify Output",
+      "parseNumbers": "Parse Numbers"
     },
     "JsonDiff": {
       "original": "JSON original",
@@ -1259,7 +1259,7 @@
       "currentWeek": "Numărul săptămânii curente",
       "yearProgress": "Progresul anului",
       "week": "Săptămână",
-      "weekNumber": "[ro] Week Number"
+      "weekNumber": "Week Number"
     },
     "WhatsappLink": {
       "phoneNumber": "Număr de telefon",
@@ -1369,14 +1369,14 @@
       "copy": "Copie"
     },
     "CodeEditor": {
-      "language": "[ro] Language",
-      "theme": "[ro] Theme",
-      "fontSize": "[ro] Font Size",
-      "minimap": "[ro] Minimap",
-      "run": "[ro] Run",
-      "running": "[ro] Running...",
-      "output": "[ro] Output",
-      "clearOutput": "[ro] Clear Output"
+      "language": "Language",
+      "theme": "Theme",
+      "fontSize": "Font Size",
+      "minimap": "Minimap",
+      "run": "Run",
+      "running": "Running...",
+      "output": "Output",
+      "clearOutput": "Clear Output"
     }
   },
   "BlogPosts": {
@@ -1744,8 +1744,8 @@
   },
   "MarkdownEditor": {
     "previewLabel": "Previzualizare live",
-    "inputLabel": "[ro] Editor",
-    "inputPlaceholder": "[ro] Type your markdown here..."
+    "inputLabel": "Editor",
+    "inputPlaceholder": "Type your markdown here..."
   },
   "CipherTools": {
     "shiftAmount": "Suma de schimb (N)",
@@ -1855,8 +1855,8 @@
       "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * * command_to_run\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Exemple</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Rulează în fiecare zi la miezul nopții: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var()*></*->\">0-color\n<p class=\"mb-6 text-[var(--foreground)]\">Rulează la fiecare 15 minute: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var() *-]\">*-/var() *-->*</code>",
       "block_4": "Exemple",
       "block_5": "Aveți nevoie de ajutor?Utilizați <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generatorul Cron</a> pentru a crea expresii vizual.",
-      "block_6": "[ro] Run every 15 minutes: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "[ro] Need help? Use our <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
+      "block_6": "Run every 15 minutes: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
+      "block_7": "Need help? Use our <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
     },
     "secure-password-storage-local": {
       "block_1": "Problema cu Cloud Vaults",
@@ -1869,133 +1869,133 @@
     }
   },
   "MockDataGenerator": {
-    "settings": "[ro] Configuration",
-    "rowCount": "[ro] Row Count",
-    "format": "[ro] Output Format",
-    "generate": "[ro] Generate Data",
-    "fields": "[ro] Fields",
-    "preview": "[ro] Data Preview",
-    "copy": "[ro] Copy to Clipboard",
-    "download": "[ro] Download File",
-    "copied": "[ro] Data copied to clipboard!",
-    "placeholder": "[ro] Generate data to see preview...",
-    "name": "[ro] Mock Data Generator",
-    "description": "[ro] Generate random JSON or CSV data for testing purposes with custom schema."
+    "settings": "Configuration",
+    "rowCount": "Row Count",
+    "format": "Output Format",
+    "generate": "Generate Data",
+    "fields": "Fields",
+    "preview": "Data Preview",
+    "copy": "Copy to Clipboard",
+    "download": "Download File",
+    "copied": "Data copied to clipboard!",
+    "placeholder": "Generate data to see preview...",
+    "name": "Mock Data Generator",
+    "description": "Generate random JSON or CSV data for testing purposes with custom schema."
   },
   "Credit": {
-    "title": "[ro] Community Credit",
-    "inspiredBy": "[ro] This tool was inspired by a suggestion from",
-    "inspiredByApp": "[ro] This tool was inspired by an app developed by",
-    "checkOut": "[ro] Check out",
-    "thanks": "[ro] Thanks for helping make DailyDevTools better ❤️"
+    "title": "Community Credit",
+    "inspiredBy": "This tool was inspired by a suggestion from",
+    "inspiredByApp": "This tool was inspired by an app developed by",
+    "checkOut": "Check out",
+    "thanks": "Thanks for helping make DailyDevTools better ❤️"
   },
   "CurlConverter": {
-    "title": "[ro] CURL Converter",
-    "description": "[ro] Convert CURL commands to Python, JavaScript, Go, PHP, and more.",
-    "inputPlaceholder": "[ro] Paste your CURL command here...",
-    "outputPlaceholder": "[ro] Generated code will appear here...",
-    "convert": "[ro] Convert",
-    "language": "[ro] Target Language",
-    "copy": "[ro] Copy Code"
+    "title": "CURL Converter",
+    "description": "Convert CURL commands to Python, JavaScript, Go, PHP, and more.",
+    "inputPlaceholder": "Paste your CURL command here...",
+    "outputPlaceholder": "Generated code will appear here...",
+    "convert": "Convert",
+    "language": "Target Language",
+    "copy": "Copy Code"
   },
   "APIDocs": {
-    "title": "[ro] API Documentation Builder",
-    "description": "[ro] Create beautiful API documentation from cURL commands without writing OpenAPI specs.",
-    "searchCollections": "[ro] Search collections...",
-    "newCollection": "[ro] New Collection",
-    "createCollection": "[ro] Create Collection",
-    "editCollection": "[ro] Edit Collection",
-    "deleteCollection": "[ro] Delete Collection",
-    "deleteCollectionConfirm": "[ro] Are you sure you want to delete this collection and all its endpoints?",
-    "delete": "[ro] Delete",
-    "cancel_action": "[ro] Cancel",
-    "cancel": "[ro] Cancel",
-    "noCollectionsYet": "[ro] No collections yet",
-    "noCollectionsFound": "[ro] No collections found",
-    "tryDifferentSearch": "[ro] Try a different search term",
-    "createFirstCollection": "[ro] Create your first API collection to start documenting your endpoints",
-    "endpoint": "[ro] endpoint",
-    "endpoints": "[ro] endpoints",
-    "more": "[ro] more",
-    "edit": "[ro] Edit",
-    "addEndpoint": "[ro] Add Endpoint",
-    "editEndpoint": "[ro] Edit Endpoint",
-    "noEndpointsYet": "[ro] No endpoints yet",
-    "addFirstEndpoint": "[ro] Add your first endpoint by pasting a cURL command",
-    "deleteEndpoint": "[ro] Delete Endpoint",
-    "deleteEndpointConfirm": "[ro] Are you sure you want to delete this endpoint?",
-    "collectionName": "[ro] Collection Name",
-    "collectionNamePlaceholder": "[ro] e.g., Payment API",
-    "baseUrl": "[ro] Base URL",
-    "baseUrlPlaceholder": "[ro] https://api.example.com/v1",
-    "baseUrlHelp": "[ro] The base URL for all endpoints in this collection",
-    "descriptionLabel": "[ro] Description",
-    "descriptionPlaceholder": "[ro] Optional description for this API",
-    "authType": "[ro] Authentication Type",
-    "authNone": "[ro] No Authentication",
-    "authBearer": "[ro] Bearer Token",
-    "authApiKey": "[ro] API Key",
-    "authBasic": "[ro] Basic Auth",
-    "saveChanges": "[ro] Save Changes",
-    "collectionNameRequired": "[ro] Collection name is required",
-    "baseUrlRequired": "[ro] Base URL is required",
-    "invalidUrl": "[ro] Please enter a valid URL",
-    "pasteCurl": "[ro] Paste your cURL command",
-    "curlTip": "[ro] Tip: Copy a cURL command from your browser's DevTools Network tab",
-    "parseCurl": "[ro] Parse cURL",
-    "enterCurlCommand": "[ro] Please enter a cURL command",
-    "invalidCurlCommand": "[ro] This doesn't look like a cURL command. It should start with \"curl\"",
-    "endpointName": "[ro] Endpoint Name",
-    "endpointNamePlaceholder": "[ro] e.g., Create User",
-    "descriptionPlaceholderEndpoint": "[ro] What does this endpoint do?",
-    "method": "[ro] Method",
-    "path": "[ro] Path",
-    "pathPlaceholder": "[ro] /users/':id'",
-    "headers": "[ro] Headers",
-    "addHeader": "[ro] + Add Header",
-    "noHeaders": "[ro] No headers",
-    "key": "[ro] Key",
-    "value": "[ro] Value",
-    "queryParameters": "[ro] Query Parameters",
-    "addParameter": "[ro] + Add Parameter",
-    "noQueryParameters": "[ro] No query parameters",
-    "requestBody": "[ro] Request Body",
-    "backToCurl": "[ro] ← Back to cURL",
-    "endpointNameRequired": "[ro] Endpoint name is required",
-    "pathRequired": "[ro] Path is required",
-    "exportMd": "[ro] Export MD",
-    "codeExamples": "[ro] Code Examples",
-    "header": "[ro] Header",
-    "parameter": "[ro] Parameter",
-    "noCurlAvailable": "[ro] // No cURL command available"
+    "title": "API Documentation Builder",
+    "description": "Create beautiful API documentation from cURL commands without writing OpenAPI specs.",
+    "searchCollections": "Search collections...",
+    "newCollection": "New Collection",
+    "createCollection": "Create Collection",
+    "editCollection": "Edit Collection",
+    "deleteCollection": "Delete Collection",
+    "deleteCollectionConfirm": "Are you sure you want to delete this collection and all its endpoints?",
+    "delete": "Delete",
+    "cancel_action": "Cancel",
+    "cancel": "Cancel",
+    "noCollectionsYet": "No collections yet",
+    "noCollectionsFound": "No collections found",
+    "tryDifferentSearch": "Try a different search term",
+    "createFirstCollection": "Create your first API collection to start documenting your endpoints",
+    "endpoint": "endpoint",
+    "endpoints": "endpoints",
+    "more": "more",
+    "edit": "Edit",
+    "addEndpoint": "Add Endpoint",
+    "editEndpoint": "Edit Endpoint",
+    "noEndpointsYet": "No endpoints yet",
+    "addFirstEndpoint": "Add your first endpoint by pasting a cURL command",
+    "deleteEndpoint": "Delete Endpoint",
+    "deleteEndpointConfirm": "Are you sure you want to delete this endpoint?",
+    "collectionName": "Collection Name",
+    "collectionNamePlaceholder": "e.g., Payment API",
+    "baseUrl": "Base URL",
+    "baseUrlPlaceholder": "https://api.example.com/v1",
+    "baseUrlHelp": "The base URL for all endpoints in this collection",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Optional description for this API",
+    "authType": "Authentication Type",
+    "authNone": "No Authentication",
+    "authBearer": "Bearer Token",
+    "authApiKey": "API Key",
+    "authBasic": "Basic Auth",
+    "saveChanges": "Save Changes",
+    "collectionNameRequired": "Collection name is required",
+    "baseUrlRequired": "Base URL is required",
+    "invalidUrl": "Please enter a valid URL",
+    "pasteCurl": "Paste your cURL command",
+    "curlTip": "Tip: Copy a cURL command from your browser's DevTools Network tab",
+    "parseCurl": "Parse cURL",
+    "enterCurlCommand": "Please enter a cURL command",
+    "invalidCurlCommand": "This doesn't look like a cURL command. It should start with \"curl\"",
+    "endpointName": "Endpoint Name",
+    "endpointNamePlaceholder": "e.g., Create User",
+    "descriptionPlaceholderEndpoint": "What does this endpoint do?",
+    "method": "Method",
+    "path": "Path",
+    "pathPlaceholder": "/users/':id'",
+    "headers": "Headers",
+    "addHeader": "+ Add Header",
+    "noHeaders": "No headers",
+    "key": "Key",
+    "value": "Value",
+    "queryParameters": "Query Parameters",
+    "addParameter": "+ Add Parameter",
+    "noQueryParameters": "No query parameters",
+    "requestBody": "Request Body",
+    "backToCurl": "← Back to cURL",
+    "endpointNameRequired": "Endpoint name is required",
+    "pathRequired": "Path is required",
+    "exportMd": "Export MD",
+    "codeExamples": "Code Examples",
+    "header": "Header",
+    "parameter": "Parameter",
+    "noCurlAvailable": "// No cURL command available"
   },
   "VisualDatabaseDesigner": {
     "sidebar": {
-      "title": "[ro] Schema Designer",
-      "targetDatabase": "[ro] Target Database",
-      "addTable": "[ro] Add Table",
-      "clearAll": "[ro] Clear All",
-      "importSql": "[ro] Import SQL",
-      "fields": "[ro] Add Fields",
-      "generatedSql": "[ro] Generated Output",
-      "copy": "[ro] Copy",
-      "download": "[ro] Download"
+      "title": "Schema Designer",
+      "targetDatabase": "Target Database",
+      "addTable": "Add Table",
+      "clearAll": "Clear All",
+      "importSql": "Import SQL",
+      "fields": "Add Fields",
+      "generatedSql": "Generated Output",
+      "copy": "Copy",
+      "download": "Download"
     },
     "canvas": {
-      "autoLayout": "[ro] Auto Layout"
+      "autoLayout": "Auto Layout"
     },
     "import": {
-      "title": "[ro] Import SQL",
-      "placeholder": "[ro] Paste your SQL create table statements here...",
-      "button": "[ro] Import"
+      "title": "Import SQL",
+      "placeholder": "Paste your SQL create table statements here...",
+      "button": "Import"
     },
     "table": {
-      "tableNamePlaceholder": "[ro] Table Name",
-      "deleteTable": "[ro] Delete Table",
-      "columnPlaceholder": "[ro] Column Name",
-      "deleteColumn": "[ro] Delete Column",
-      "addColumn": "[ro] Add Column",
-      "primaryKey": "[ro] Toggle Primary Key"
+      "tableNamePlaceholder": "Table Name",
+      "deleteTable": "Delete Table",
+      "columnPlaceholder": "Column Name",
+      "deleteColumn": "Delete Column",
+      "addColumn": "Add Column",
+      "primaryKey": "Toggle Primary Key"
     }
   },
   "About": {

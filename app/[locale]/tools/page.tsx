@@ -1,4 +1,5 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Suspense } from 'react';
 import ToolsExplorer from '../../components/ToolsExplorer';
 import { localizedUrl, hreflangAlternates } from '../../lib/seo';
 
@@ -17,6 +18,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default async function ToolsPage({ params }: { params: Promise<{ locale: string }> }) {
-    await params;
-    return <ToolsExplorer />;
+    setRequestLocale((await params).locale);
+    return <Suspense><ToolsExplorer /></Suspense>;
 }

@@ -32,14 +32,14 @@ export default function Header() {
 
     return (
         <nav
-            className={`fixed left-1/2 -translate-x-1/2 z-[100] flex justify-center items-center w-[calc(100%-32px)] ${pathname === "/" ? "max-w-[1000px] px-5 rounded-full" : "max-w-[1280px] rounded-2xl"} border border-[var(--border-color)] bg-[var(--header-bg)] backdrop-blur-[20px] shadow-sm transition-all duration-300
+            className={`fixed left-1/2 -translate-x-1/2 z-[100] flex justify-center items-center w-[calc(100%-32px)] ${pathname === "/" ? "max-w-[1000px] px-3 md:px-5 rounded-full" : "max-w-[1280px] rounded-2xl"} border border-[var(--border-color)] bg-[var(--header-bg)] backdrop-blur-[20px] shadow-sm transition-all duration-300
                 ${isScrolled ? "top-1" : "top-4"}`}
         >
             <div className="flex items-center justify-between py-3 w-full h-full max-w-[1200px] mx-auto">
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2 h-9 rounded-lg no-underline group focus-visible:ring-2 focus-visible:ring-orange-500/50 outline-none">
                     <Image src="/project_logo.webp" alt="DailyDevTools Logo" width={42} height={42} priority />
-                    <span className="text-[18px] font-bold font-heading tracking-tight text-[var(--title-color)]">{t('title')}</span>
+                    <span className="text-base sm:text-[18px] font-bold font-heading tracking-tight text-[var(--title-color)]">{t('title')}</span>
                 </Link>
 
                 {/* Desktop Nav */}
@@ -91,7 +91,7 @@ export default function Header() {
                 </div>
 
                 {/* Mobile Nav Toggle */}
-                <div className="flex md:hidden items-center gap-3 mobile-nav-toggle">
+                <div className="flex md:hidden items-center gap-1 mobile-nav-toggle">
                     <ThemeToggle />
                     <button
                         onClick={() => setMobileMenuOpen(!mobileMenuOpen)}

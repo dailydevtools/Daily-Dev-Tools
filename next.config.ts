@@ -4,17 +4,12 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
-  async redirects() {
-    return [
-      {
-        source: '/chmod-calculator',
-        destination: '/tools/chmod-calculator',
-        permanent: true,
-      },
-    ];
-  },
+  // Production is plain files in out/: no functions, so nothing to exceed a usage quota.
+  // Redirects live in public/_redirects. Dev keeps middleware.ts for unprefixed URLs.
+  output: process.env.NODE_ENV === "production" ? "export" : undefined,
   transpilePackages: ["@dailydevtools/core-utils"],
   images: {
+    unoptimized: true,
     remotePatterns: [
       { protocol: "https", hostname: "avatars.githubusercontent.com" },
     ],

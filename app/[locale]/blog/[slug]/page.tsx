@@ -6,7 +6,7 @@ import BlogSchema from "../../../components/BlogSchema";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import BlogPostContent from "./BlogPostContent";
 import { routing } from "@/i18n/routing";
-import { siteUrl, localizedUrl, hreflangAlternates } from "../../../lib/seo";
+import { ogImage, localizedUrl, hreflangAlternates } from "../../../lib/seo";
 
 interface Props {
     params: Promise<{ slug: string; locale: string }>;
@@ -34,9 +34,7 @@ export async function generateMetadata({ params }: Props) {
     const description = tPosts.has(`${post.slug}.excerpt`) ? tPosts(`${post.slug}.excerpt`) : post.excerpt;
     const canonical = localizedUrl(locale, `/blog/${post.slug}`);
 
-    const ogImageUrl = new URL(`${siteUrl}/api/og`);
-    ogImageUrl.searchParams.set('title', title);
-    ogImageUrl.searchParams.set('description', description);
+    const ogImageUrl = ogImage(post.slug);
 
     return {
         title: title,
@@ -50,7 +48,7 @@ export async function generateMetadata({ params }: Props) {
             url: canonical,
             images: [
                 {
-                    url: ogImageUrl.toString(),
+                    url: ogImageUrl,
                     width: 1200,
                     height: 630,
                     alt: title,
@@ -61,7 +59,7 @@ export async function generateMetadata({ params }: Props) {
             card: 'summary_large_image',
             title: title,
             description: description,
-            images: [ogImageUrl.toString()],
+            images: [ogImageUrl],
         },
         alternates: {
             canonical: canonical,

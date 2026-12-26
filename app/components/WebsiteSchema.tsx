@@ -5,7 +5,7 @@ export default function WebsiteSchema() {
         "name": "DailyDevTools",
         "alternateName": "Daily Dev Tools",
         "url": "https://www.dailydev.tools",
-        "description": "90+ free online developer tools for JSON formatting, Base64 encoding, URL encoding, and more.",
+        "description": "100 free online developer tools for JSON formatting, Base64 encoding, URL encoding, and more.",
         "potentialAction": {
             "@type": "SearchAction",
             "target": {
@@ -23,7 +23,7 @@ export default function WebsiteSchema() {
         "url": "https://www.dailydev.tools",
         "logo": "https://www.dailydev.tools/project_logo.png",
         "sameAs": [
-            "https://github.com/sohanpaliyal/Daily-Dev-Tools",
+            "https://github.com/dailydevtools/Daily-Dev-Tools",
             "https://linkedin.com/in/sohanpaliyal"
         ],
         "contactPoint": {
@@ -43,11 +43,6 @@ export default function WebsiteSchema() {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "ratingCount": "150"
         }
     };
 

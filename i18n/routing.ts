@@ -1,3 +1,4 @@
+import { createElement, type ComponentProps } from 'react';
 import { defineRouting } from 'next-intl/routing';
 import { createNavigation } from 'next-intl/navigation';
 
@@ -21,5 +22,10 @@ export const routing = defineRouting({
 
 // Lightweight wrappers around Next.js' navigation APIs
 // that will consider the routing configuration
-export const { Link, redirect, usePathname, useRouter, getPathname } =
-    createNavigation(routing);
+const navigation = createNavigation(routing);
+export const { redirect, usePathname, useRouter, getPathname } = navigation;
+
+// The static export drops prefetch fragments to stay under the host's file limit
+// (see static-export.mjs), so links load the page payload on click instead.
+export const Link = ((props: ComponentProps<typeof navigation.Link>) =>
+    createElement(navigation.Link, { prefetch: false, ...props })) as typeof navigation.Link;

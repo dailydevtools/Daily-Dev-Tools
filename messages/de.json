@@ -59,14 +59,14 @@
       "title": "Bereit, Ihre Produktivität zu steigern?",
       "text": "Beginnen Sie kostenlos mit der Nutzung unserer Entwicklertools. Keine Anmeldung erforderlich, keine Datenerfassung.",
       "button": "Kostenlos starten",
-      "feedbackText": "[de] Have an idea or found a bug? Your feedback drives what we build next.",
-      "feedbackButton": "[de] Share Feedback"
+      "feedbackText": "Have an idea or found a bug? Your feedback drives what we build next.",
+      "feedbackButton": "Share Feedback"
     },
     "openTool": "Tool öffnen",
     "noResults": "Keine Tools gefunden für",
     "clearFilters": "Filter löschen",
-    "exploreButton": "[de] Explore Tools",
-    "starOnGithub": "[de] Star on GitHub"
+    "exploreButton": "Explore Tools",
+    "starOnGithub": "Star on GitHub"
   },
   "Footer": {
     "builtWith": "Erstellt mit ❤️ von",
@@ -446,36 +446,36 @@
       "description": "URLs für bessere Lesbarkeit formatieren"
     },
     "mock-data-generator": {
-      "name": "[de] Mock Data Generator",
-      "description": "[de] Generate random JSON/CSV data"
+      "name": "Mock Data Generator",
+      "description": "Generate random JSON/CSV data"
     },
     "code-editor": {
-      "name": "[de] Online Code Editor",
-      "description": "[de] Write, edit, and format code with syntax highlighting"
+      "name": "Online Code Editor",
+      "description": "Write, edit, and format code with syntax highlighting"
     },
     "cron-generator": {
-      "name": "[de] Cron Generator",
-      "description": "[de] Generate cron schedule expressions easily"
+      "name": "Cron Generator",
+      "description": "Generate cron schedule expressions easily"
     },
     "css-clip-path": {
-      "name": "[de] CSS Clip Path Generator",
-      "description": "[de] Create custom shapes with CSS clip-path"
+      "name": "CSS Clip Path Generator",
+      "description": "Create custom shapes with CSS clip-path"
     },
     "meta-generator": {
-      "name": "[de] Meta Tag Builder",
-      "description": "[de] Generate SEO meta tags for your website"
+      "name": "Meta Tag Builder",
+      "description": "Generate SEO meta tags for your website"
     },
     "curl-converter": {
-      "name": "[de] CURL Converter",
-      "description": "[de] Convert CURL commands to Python, JavaScript, Go and more"
+      "name": "CURL Converter",
+      "description": "Convert CURL commands to Python, JavaScript, Go and more"
     },
     "api-docs": {
-      "name": "[de] API Documentation Builder",
-      "description": "[de] Create beautiful API docs from cURL commands"
+      "name": "API Documentation Builder",
+      "description": "Create beautiful API docs from cURL commands"
     },
     "visual-database-designer": {
-      "name": "[de] Visual Schema Designer",
-      "description": "[de] Visually design database schemas and export SQL"
+      "name": "Visual Schema Designer",
+      "description": "Visually design database schemas and export SQL"
     }
   },
   "Terms": {
@@ -570,7 +570,7 @@
       "convert": "Konvertieren",
       "validate": "Bestätigen",
       "resultPlaceholder": "Das Ergebnis erscheint hier...",
-      "swap": "[de] Swap"
+      "swap": "Swap"
     },
     "Base64Encoder": {
       "encode": "Kodieren",
@@ -688,8 +688,8 @@
       "editor": "Editor",
       "preview": "Vorschau",
       "inputPlaceholder": "Markdown hier eingeben...",
-      "inputLabel": "[de] Editor",
-      "previewLabel": "[de] Live Preview"
+      "inputLabel": "Editor",
+      "previewLabel": "Live Preview"
     },
     "TextDiff": {
       "original": "Originaltext",
@@ -713,7 +713,7 @@
       "paragraphs": "Absätze",
       "generate": "Erzeugen",
       "copy": "Kopie",
-      "copyText": "[de] Copy Text"
+      "copyText": "Copy Text"
     },
     "GradientGenerator": {
       "angle": "Winkel",
@@ -987,8 +987,8 @@
       "csvInput": "CSV-Eingabe",
       "jsonOutput": "JSON-Ausgabe",
       "csvOutput": "CSV-Ausgabe",
-      "minifyOutput": "[de] Minify Output",
-      "parseNumbers": "[de] Parse Numbers"
+      "minifyOutput": "Minify Output",
+      "parseNumbers": "Parse Numbers"
     },
     "JsonDiff": {
       "original": "Original-JSON",
@@ -1259,7 +1259,7 @@
       "currentWeek": "Aktuelle Wochennummer",
       "yearProgress": "Jahresfortschritt",
       "week": "Woche",
-      "weekNumber": "[de] Week Number"
+      "weekNumber": "Week Number"
     },
     "WhatsappLink": {
       "phoneNumber": "Telefonnummer",
@@ -1369,14 +1369,14 @@
       "copy": "Kopie"
     },
     "CodeEditor": {
-      "language": "[de] Language",
-      "theme": "[de] Theme",
-      "fontSize": "[de] Font Size",
-      "minimap": "[de] Minimap",
-      "run": "[de] Run",
-      "running": "[de] Running...",
-      "output": "[de] Output",
-      "clearOutput": "[de] Clear Output"
+      "language": "Language",
+      "theme": "Theme",
+      "fontSize": "Font Size",
+      "minimap": "Minimap",
+      "run": "Run",
+      "running": "Running...",
+      "output": "Output",
+      "clearOutput": "Clear Output"
     }
   },
   "BlogPosts": {
@@ -1744,8 +1744,8 @@
   },
   "MarkdownEditor": {
     "previewLabel": "Live-Vorschau",
-    "inputLabel": "[de] Editor",
-    "inputPlaceholder": "[de] Type your markdown here..."
+    "inputLabel": "Editor",
+    "inputPlaceholder": "Type your markdown here..."
   },
   "CipherTools": {
     "shiftAmount": "Verschiebungsbetrag (N)",
@@ -1869,133 +1869,133 @@
     }
   },
   "MockDataGenerator": {
-    "settings": "[de] Configuration",
-    "rowCount": "[de] Row Count",
-    "format": "[de] Output Format",
-    "generate": "[de] Generate Data",
-    "fields": "[de] Fields",
-    "preview": "[de] Data Preview",
-    "copy": "[de] Copy to Clipboard",
-    "download": "[de] Download File",
-    "copied": "[de] Data copied to clipboard!",
-    "placeholder": "[de] Generate data to see preview...",
-    "name": "[de] Mock Data Generator",
-    "description": "[de] Generate random JSON or CSV data for testing purposes with custom schema."
+    "settings": "Configuration",
+    "rowCount": "Row Count",
+    "format": "Output Format",
+    "generate": "Generate Data",
+    "fields": "Fields",
+    "preview": "Data Preview",
+    "copy": "Copy to Clipboard",
+    "download": "Download File",
+    "copied": "Data copied to clipboard!",
+    "placeholder": "Generate data to see preview...",
+    "name": "Mock Data Generator",
+    "description": "Generate random JSON or CSV data for testing purposes with custom schema."
   },
   "Credit": {
-    "title": "[de] Community Credit",
-    "inspiredBy": "[de] This tool was inspired by a suggestion from",
-    "inspiredByApp": "[de] This tool was inspired by an app developed by",
-    "checkOut": "[de] Check out",
-    "thanks": "[de] Thanks for helping make DailyDevTools better ❤️"
+    "title": "Community Credit",
+    "inspiredBy": "This tool was inspired by a suggestion from",
+    "inspiredByApp": "This tool was inspired by an app developed by",
+    "checkOut": "Check out",
+    "thanks": "Thanks for helping make DailyDevTools better ❤️"
   },
   "CurlConverter": {
-    "title": "[de] CURL Converter",
-    "description": "[de] Convert CURL commands to Python, JavaScript, Go, PHP, and more.",
-    "inputPlaceholder": "[de] Paste your CURL command here...",
-    "outputPlaceholder": "[de] Generated code will appear here...",
-    "convert": "[de] Convert",
-    "language": "[de] Target Language",
-    "copy": "[de] Copy Code"
+    "title": "CURL Converter",
+    "description": "Convert CURL commands to Python, JavaScript, Go, PHP, and more.",
+    "inputPlaceholder": "Paste your CURL command here...",
+    "outputPlaceholder": "Generated code will appear here...",
+    "convert": "Convert",
+    "language": "Target Language",
+    "copy": "Copy Code"
   },
   "APIDocs": {
-    "title": "[de] API Documentation Builder",
-    "description": "[de] Create beautiful API documentation from cURL commands without writing OpenAPI specs.",
-    "searchCollections": "[de] Search collections...",
-    "newCollection": "[de] New Collection",
-    "createCollection": "[de] Create Collection",
-    "editCollection": "[de] Edit Collection",
-    "deleteCollection": "[de] Delete Collection",
-    "deleteCollectionConfirm": "[de] Are you sure you want to delete this collection and all its endpoints?",
-    "delete": "[de] Delete",
-    "cancel_action": "[de] Cancel",
-    "cancel": "[de] Cancel",
-    "noCollectionsYet": "[de] No collections yet",
-    "noCollectionsFound": "[de] No collections found",
-    "tryDifferentSearch": "[de] Try a different search term",
-    "createFirstCollection": "[de] Create your first API collection to start documenting your endpoints",
-    "endpoint": "[de] endpoint",
-    "endpoints": "[de] endpoints",
-    "more": "[de] more",
-    "edit": "[de] Edit",
-    "addEndpoint": "[de] Add Endpoint",
-    "editEndpoint": "[de] Edit Endpoint",
-    "noEndpointsYet": "[de] No endpoints yet",
-    "addFirstEndpoint": "[de] Add your first endpoint by pasting a cURL command",
-    "deleteEndpoint": "[de] Delete Endpoint",
-    "deleteEndpointConfirm": "[de] Are you sure you want to delete this endpoint?",
-    "collectionName": "[de] Collection Name",
-    "collectionNamePlaceholder": "[de] e.g., Payment API",
-    "baseUrl": "[de] Base URL",
-    "baseUrlPlaceholder": "[de] https://api.example.com/v1",
-    "baseUrlHelp": "[de] The base URL for all endpoints in this collection",
-    "descriptionLabel": "[de] Description",
-    "descriptionPlaceholder": "[de] Optional description for this API",
-    "authType": "[de] Authentication Type",
-    "authNone": "[de] No Authentication",
-    "authBearer": "[de] Bearer Token",
-    "authApiKey": "[de] API Key",
-    "authBasic": "[de] Basic Auth",
-    "saveChanges": "[de] Save Changes",
-    "collectionNameRequired": "[de] Collection name is required",
-    "baseUrlRequired": "[de] Base URL is required",
-    "invalidUrl": "[de] Please enter a valid URL",
-    "pasteCurl": "[de] Paste your cURL command",
-    "curlTip": "[de] Tip: Copy a cURL command from your browser's DevTools Network tab",
-    "parseCurl": "[de] Parse cURL",
-    "enterCurlCommand": "[de] Please enter a cURL command",
-    "invalidCurlCommand": "[de] This doesn't look like a cURL command. It should start with \"curl\"",
-    "endpointName": "[de] Endpoint Name",
-    "endpointNamePlaceholder": "[de] e.g., Create User",
-    "descriptionPlaceholderEndpoint": "[de] What does this endpoint do?",
-    "method": "[de] Method",
-    "path": "[de] Path",
-    "pathPlaceholder": "[de] /users/':id'",
-    "headers": "[de] Headers",
-    "addHeader": "[de] + Add Header",
-    "noHeaders": "[de] No headers",
-    "key": "[de] Key",
-    "value": "[de] Value",
-    "queryParameters": "[de] Query Parameters",
-    "addParameter": "[de] + Add Parameter",
-    "noQueryParameters": "[de] No query parameters",
-    "requestBody": "[de] Request Body",
-    "backToCurl": "[de] ← Back to cURL",
-    "endpointNameRequired": "[de] Endpoint name is required",
-    "pathRequired": "[de] Path is required",
-    "exportMd": "[de] Export MD",
-    "codeExamples": "[de] Code Examples",
-    "header": "[de] Header",
-    "parameter": "[de] Parameter",
-    "noCurlAvailable": "[de] // No cURL command available"
+    "title": "API Documentation Builder",
+    "description": "Create beautiful API documentation from cURL commands without writing OpenAPI specs.",
+    "searchCollections": "Search collections...",
+    "newCollection": "New Collection",
+    "createCollection": "Create Collection",
+    "editCollection": "Edit Collection",
+    "deleteCollection": "Delete Collection",
+    "deleteCollectionConfirm": "Are you sure you want to delete this collection and all its endpoints?",
+    "delete": "Delete",
+    "cancel_action": "Cancel",
+    "cancel": "Cancel",
+    "noCollectionsYet": "No collections yet",
+    "noCollectionsFound": "No collections found",
+    "tryDifferentSearch": "Try a different search term",
+    "createFirstCollection": "Create your first API collection to start documenting your endpoints",
+    "endpoint": "endpoint",
+    "endpoints": "endpoints",
+    "more": "more",
+    "edit": "Edit",
+    "addEndpoint": "Add Endpoint",
+    "editEndpoint": "Edit Endpoint",
+    "noEndpointsYet": "No endpoints yet",
+    "addFirstEndpoint": "Add your first endpoint by pasting a cURL command",
+    "deleteEndpoint": "Delete Endpoint",
+    "deleteEndpointConfirm": "Are you sure you want to delete this endpoint?",
+    "collectionName": "Collection Name",
+    "collectionNamePlaceholder": "e.g., Payment API",
+    "baseUrl": "Base URL",
+    "baseUrlPlaceholder": "https://api.example.com/v1",
+    "baseUrlHelp": "The base URL for all endpoints in this collection",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Optional description for this API",
+    "authType": "Authentication Type",
+    "authNone": "No Authentication",
+    "authBearer": "Bearer Token",
+    "authApiKey": "API Key",
+    "authBasic": "Basic Auth",
+    "saveChanges": "Save Changes",
+    "collectionNameRequired": "Collection name is required",
+    "baseUrlRequired": "Base URL is required",
+    "invalidUrl": "Please enter a valid URL",
+    "pasteCurl": "Paste your cURL command",
+    "curlTip": "Tip: Copy a cURL command from your browser's DevTools Network tab",
+    "parseCurl": "Parse cURL",
+    "enterCurlCommand": "Please enter a cURL command",
+    "invalidCurlCommand": "This doesn't look like a cURL command. It should start with \"curl\"",
+    "endpointName": "Endpoint Name",
+    "endpointNamePlaceholder": "e.g., Create User",
+    "descriptionPlaceholderEndpoint": "What does this endpoint do?",
+    "method": "Method",
+    "path": "Path",
+    "pathPlaceholder": "/users/':id'",
+    "headers": "Headers",
+    "addHeader": "+ Add Header",
+    "noHeaders": "No headers",
+    "key": "Key",
+    "value": "Value",
+    "queryParameters": "Query Parameters",
+    "addParameter": "+ Add Parameter",
+    "noQueryParameters": "No query parameters",
+    "requestBody": "Request Body",
+    "backToCurl": "← Back to cURL",
+    "endpointNameRequired": "Endpoint name is required",
+    "pathRequired": "Path is required",
+    "exportMd": "Export MD",
+    "codeExamples": "Code Examples",
+    "header": "Header",
+    "parameter": "Parameter",
+    "noCurlAvailable": "// No cURL command available"
   },
   "VisualDatabaseDesigner": {
     "sidebar": {
-      "title": "[de] Schema Designer",
-      "targetDatabase": "[de] Target Database",
-      "addTable": "[de] Add Table",
-      "clearAll": "[de] Clear All",
-      "importSql": "[de] Import SQL",
-      "fields": "[de] Add Fields",
-      "generatedSql": "[de] Generated Output",
-      "copy": "[de] Copy",
-      "download": "[de] Download"
+      "title": "Schema Designer",
+      "targetDatabase": "Target Database",
+      "addTable": "Add Table",
+      "clearAll": "Clear All",
+      "importSql": "Import SQL",
+      "fields": "Add Fields",
+      "generatedSql": "Generated Output",
+      "copy": "Copy",
+      "download": "Download"
     },
     "canvas": {
-      "autoLayout": "[de] Auto Layout"
+      "autoLayout": "Auto Layout"
     },
     "import": {
-      "title": "[de] Import SQL",
-      "placeholder": "[de] Paste your SQL create table statements here...",
-      "button": "[de] Import"
+      "title": "Import SQL",
+      "placeholder": "Paste your SQL create table statements here...",
+      "button": "Import"
     },
     "table": {
-      "tableNamePlaceholder": "[de] Table Name",
-      "deleteTable": "[de] Delete Table",
-      "columnPlaceholder": "[de] Column Name",
-      "deleteColumn": "[de] Delete Column",
-      "addColumn": "[de] Add Column",
-      "primaryKey": "[de] Toggle Primary Key"
+      "tableNamePlaceholder": "Table Name",
+      "deleteTable": "Delete Table",
+      "columnPlaceholder": "Column Name",
+      "deleteColumn": "Delete Column",
+      "addColumn": "Add Column",
+      "primaryKey": "Toggle Primary Key"
     }
   },
   "About": {

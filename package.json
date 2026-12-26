@@ -18,8 +18,9 @@
   "license": "MIT",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node static-export.mjs",
+    "start": "npx serve out",
+    "deploy:site": "pnpm build && npx wrangler@4 pages deploy out --project-name dailydev-tools --branch main",
     "lint": "next lint",
     "type-check": "tsc --noEmit",
     "prepare": "husky"

@@ -1,19 +1,28 @@
-/* eslint-disable @next/next/no-img-element */
 import { ImageResponse } from 'next/og';
-import { NextRequest } from 'next/server';
 import { tools } from '@/app/data/tools';
+import { blogPosts } from '@/app/[locale]/blog/data';
 
-export const runtime = 'edge';
+// Rendered once at build time into plain PNG files; nothing runs per request.
+export const dynamic = 'force-static';
+export const dynamicParams = false;
 
-export async function GET(req: NextRequest) {
-    const { searchParams } = new URL(req.url);
-    const toolId = searchParams.get('id');
-    const titleParam = searchParams.get('title');
-    const descParam = searchParams.get('description');
+const cards: Record<string, { name: string; description: string }> = {
+    home: { name: 'DailyDevTools', description: 'Free, Fast & Private Developer Tools' },
+    about: { name: 'About Us', description: 'Fast, free, and privacy-focused developer tools.' },
+    privacy: { name: 'Privacy Policy', description: 'We process your data locally in your browser.' },
+    terms: { name: 'Terms of Service', description: 'Terms of Service for DailyDevTools.' },
+    blog: { name: 'Developer Blog', description: 'Tutorials, guides, and best practices for developers.' },
+    ...Object.fromEntries(tools.map((t) => [t.id, t])),
+    ...Object.fromEntries(blogPosts.map((p) => [p.slug, { name: p.title, description: p.excerpt }])),
+};
 
-    const tool = tools.find((t) => t.id === toolId);
-    const name = titleParam || tool?.name || 'Developer Tool';
-    const description = descParam || tool?.description || 'Free online developer tool';
+export function generateStaticParams() {
+    return Object.keys(cards).map((id) => ({ file: `${id}.png` }));
+}
+
+export async function GET(_req: Request, { params }: { params: Promise<{ file: string }> }) {
+    const { file } = await params;
+    const { name, description } = cards[file.replace(/\.png$/, '')];
 
     // Clean description for display (truncate if too long)
     const displayDesc = description.length > 160 ? description.substring(0, 157) + '...' : description;
@@ -78,7 +87,7 @@ export async function GET(req: NextRequest) {
                         maxWidth: '900px',
                         marginTop: 0,
                         lineHeight: 1.5,
-                        textWrap: 'balance' as any
+                        textWrap: 'balance'
                     }}>
                         {displayDesc}
                     </p>

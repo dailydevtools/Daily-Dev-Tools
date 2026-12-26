@@ -16,6 +16,11 @@ export function localizedUrl(locale: string, path: string = ''): string {
     return `${siteUrl}${prefix}${path}`;
 }
 
+/** Prebuilt social preview image, generated at build time by app/og/[file]/route.tsx. */
+export function ogImage(id: string): string {
+    return `${siteUrl}/og/${id}.png`;
+}
+
 /** Builds an `alternates.languages` map (+ x-default) for a given path across all locales. */
 export function hreflangAlternates(path: string = ''): Record<string, string> {
     return {
@@ -52,10 +57,7 @@ export async function constructToolMetadata({
     const canonical = localizedUrl(locale, `/tools/${toolId}`);
 
     // Construct Dynamic OG Image URL with parameters
-    const ogImageUrl = new URL(`${siteUrl}/api/og`);
-    ogImageUrl.searchParams.set('id', toolId);
-    ogImageUrl.searchParams.set('title', name);
-    ogImageUrl.searchParams.set('description', rawDescription.substring(0, 200)); // Pass a bit more for image
+    const ogImageUrl = ogImage(toolId);
 
     return {
         title: {
@@ -77,7 +79,7 @@ export async function constructToolMetadata({
             type: 'website',
             images: [
                 {
-                    url: ogImageUrl.toString(),
+                    url: ogImageUrl,
                     width: 1200,
                     height: 630,
                     alt: `${name} Preview`,
@@ -88,7 +90,7 @@ export async function constructToolMetadata({
             card: "summary_large_image",
             title: name,
             description: description,
-            images: [ogImageUrl.toString()],
+            images: [ogImageUrl],
         },
     };
 }

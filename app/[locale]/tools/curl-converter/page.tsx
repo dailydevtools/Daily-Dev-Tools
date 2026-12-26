@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { setRequestLocale } from 'next-intl/server';
 import Client from './Client';
-import { siteUrl, localizedUrl } from '../../../lib/seo';
+import { ogImage, localizedUrl } from '../../../lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -11,9 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     const canonical = localizedUrl(locale, '/tools/curl-converter');
 
     // Static OG Image for this tool
-    const ogImageUrl = new URL(`${siteUrl}/api/og`);
-    ogImageUrl.searchParams.set('title', t('title'));
-    ogImageUrl.searchParams.set('description', t('description'));
+    const ogImageUrl = ogImage('curl-converter');
 
     const title = `${t('title')} - DailyDevTools`;
     const description = t('description');
@@ -33,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             type: 'website',
             images: [
                 {
-                    url: ogImageUrl.toString(),
+                    url: ogImageUrl,
                     width: 1200,
                     height: 630,
                     alt: title,
@@ -44,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             card: "summary_large_image",
             title,
             description,
-            images: [ogImageUrl.toString()],
+            images: [ogImageUrl],
         },
     };
 }

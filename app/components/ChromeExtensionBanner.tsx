@@ -30,7 +30,7 @@ export default function ChromeExtensionBanner() {
                 </div>
 
                 <a
-                    href="https://chrome.google.com/webstore/detail/dailydevtools"
+                    href="https://chromewebstore.google.com/detail/dailydevtools/jealhfpdbdbbndcpmbaejpdahkoabgmn"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 bg-[#f97316] hover:bg-[#ea6c10] text-white text-[12px] font-semibold rounded-full transition-colors duration-200 whitespace-nowrap"

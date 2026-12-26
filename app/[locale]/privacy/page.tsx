@@ -1,5 +1,6 @@
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
-import { siteUrl, localizedUrl, hreflangAlternates } from '../../lib/seo';
+import { ogImage, localizedUrl, hreflangAlternates } from '../../lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -7,9 +8,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     const description = 'Privacy Policy for DailyDevTools. We process your data locally in your browser.';
     const canonical = localizedUrl(locale, '/privacy');
 
-    const ogImageUrl = new URL(`${siteUrl}/api/og`);
-    ogImageUrl.searchParams.set('title', 'Privacy Policy');
-    ogImageUrl.searchParams.set('description', description);
+    const ogImageUrl = ogImage('privacy');
 
     return {
         title,
@@ -27,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             type: 'website',
             images: [
                 {
-                    url: ogImageUrl.toString(),
+                    url: ogImageUrl,
                     width: 1200,
                     height: 630,
                     alt: title,
@@ -38,15 +37,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             card: "summary_large_image",
             title,
             description,
-            images: [ogImageUrl.toString()],
+            images: [ogImageUrl],
         },
     };
 }
 
-import { useTranslations } from 'next-intl';
 
-export default function PrivacyPage() {
-    const t = useTranslations('Privacy');
+export default async function PrivacyPage({ params }: { params: Promise<{ locale: string }> }) {
+    setRequestLocale((await params).locale);
+    const t = await getTranslations('Privacy');
     const sections = ['localProcessing', 'dataCollection', 'cookies', 'thirdParty', 'changes', 'contact'];
 
     return (

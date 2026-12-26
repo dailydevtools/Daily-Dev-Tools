@@ -10,7 +10,7 @@ import Script from "next/script";
 import LayoutEssentials from "../components/LayoutEssentials";
 
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '../../i18n/routing';
 import { localizedUrl } from '../lib/seo';
@@ -30,6 +30,10 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 const siteUrl = "https://www.dailydev.tools";
+
+export function generateStaticParams() {
+    return routing.locales.map((locale) => ({ locale }));
+}
 
 export async function generateMetadata({
     params
@@ -140,6 +144,7 @@ export default async function LocaleLayout({
     if (!(routing.locales as readonly string[]).includes(locale)) {
         notFound();
     }
+    setRequestLocale(locale);
 
     // Providing all messages to the client
     // side is the easiest way to get started

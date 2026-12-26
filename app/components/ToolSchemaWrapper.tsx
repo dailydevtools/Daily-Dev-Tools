@@ -2,10 +2,12 @@
 
 import { usePathname } from "next/navigation";
 import { tools } from "../data/tools";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { localizedUrl } from "../lib/seo";
 
 export default function ToolSchemaWrapper() {
     const pathname = usePathname();
+    const locale = useLocale();
     const t = useTranslations('Tools');
 
     // Extract tool ID from pathname (e.g. "/en/tools/bmi-calculator" -> "bmi-calculator")
@@ -40,7 +42,7 @@ export default function ToolSchemaWrapper() {
         "@type": "SoftwareApplication",
         "name": toolName,
         "description": toolDescription,
-        "url": `https://www.dailydev.tools${pathname}`,
+        "url": localizedUrl(locale, `/tools/${tool.id}`),
         "applicationCategory": getApplicationCategory(tool.category),
         "operatingSystem": "Web Browser",
         "offers": {

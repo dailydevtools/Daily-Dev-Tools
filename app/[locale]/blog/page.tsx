@@ -1,8 +1,7 @@
 import { blogPosts } from "./data";
 import BlogCard from "../../components/BlogCard";
-import { useTranslations } from "next-intl";
-import { getTranslations } from "next-intl/server";
-import { siteUrl, localizedUrl, hreflangAlternates } from "../../lib/seo";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { ogImage, localizedUrl, hreflangAlternates } from "../../lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -12,9 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     const description = "Tutorials, guides, and best practices for developers.";
     const canonical = localizedUrl(locale, '/blog');
 
-    const ogImageUrl = new URL(`${siteUrl}/api/og`);
-    ogImageUrl.searchParams.set('title', "Developer Blog");
-    ogImageUrl.searchParams.set('description', description);
+    const ogImageUrl = ogImage('blog');
 
     return {
         title,
@@ -32,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             type: 'website',
             images: [
                 {
-                    url: ogImageUrl.toString(),
+                    url: ogImageUrl,
                     width: 1200,
                     height: 630,
                     alt: "DailyDevTools Blog",
@@ -43,14 +40,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
             card: "summary_large_image",
             title,
             description,
-            images: [ogImageUrl.toString()],
+            images: [ogImageUrl],
         },
     };
 }
 
-export default function BlogIndex() {
-    const t = useTranslations('Blog');
-    const tPosts = useTranslations('BlogPosts');
+export default async function BlogIndex({ params }: { params: Promise<{ locale: string }> }) {
+    setRequestLocale((await params).locale);
+    const t = await getTranslations('Blog');
+    const tPosts = await getTranslations('BlogPosts');
 
     // Create localized posts array
     const localizedPosts = blogPosts.map(post => ({
