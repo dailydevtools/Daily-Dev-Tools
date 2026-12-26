@@ -80,9 +80,9 @@ export default async function BlogPost({ params }: Props) {
         notFound();
     }
 
-    const localizedTitle = tPosts(`${post.slug}.title`, { fallback: post.title });
-    const localizedExcerpt = tPosts(`${post.slug}.excerpt`, { fallback: post.excerpt });
-    const localizedCategory = tPosts(`${post.slug}.category`, { fallback: post.category });
+    const localizedTitle = tPosts.has(`${post.slug}.title`) ? tPosts(`${post.slug}.title`) : post.title;
+    const localizedExcerpt = tPosts.has(`${post.slug}.excerpt`) ? tPosts(`${post.slug}.excerpt`) : post.excerpt;
+    const localizedCategory = tPosts.has(`${post.slug}.category`) ? tPosts(`${post.slug}.category`) : post.category;
 
     return (
         <article className="py-10 px-6 max-w-[800px] mx-auto w-full">

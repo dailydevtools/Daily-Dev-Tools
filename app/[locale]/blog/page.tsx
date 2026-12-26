@@ -52,9 +52,9 @@ export default async function BlogIndex({ params }: { params: Promise<{ locale: 
     // Create localized posts array
     const localizedPosts = blogPosts.map(post => ({
         ...post,
-        title: tPosts(`${post.slug}.title`, { fallback: post.title }),
-        excerpt: tPosts(`${post.slug}.excerpt`, { fallback: post.excerpt }),
-        category: tPosts(`${post.slug}.category`, { fallback: post.category }),
+        title: tPosts.has(`${post.slug}.title`) ? tPosts(`${post.slug}.title`) : post.title,
+        excerpt: tPosts.has(`${post.slug}.excerpt`) ? tPosts(`${post.slug}.excerpt`) : post.excerpt,
+        category: tPosts.has(`${post.slug}.category`) ? tPosts(`${post.slug}.category`) : post.category,
     }));
 
     return (

@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * команда_запуска",
       "block_5": "Примеры",
       "block_6": "Выполнять каждые 15 минут: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 округленный шрифт-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Нужна помощь?Используйте наш <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">генератор Cron</a> для визуального создания выражений."
+      "block_7": "Нужна помощь?Используйте наш <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">генератор Cron</a> для визуального создания выражений."
     },
     "secure-password-storage-local": {
       "block_1": "Проблема с облачными хранилищами",

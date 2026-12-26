@@ -2134,11 +2134,11 @@
     "cron-job-scheduling": {
       "block_1": "5 hvězd Cronu",
       "block_2": "Minuta, hodina, den v měsíci, měsíc, den v týdnu.To je vše.",
-      "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * * command_to_run</code></pre>\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Příklady</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Spouštět každý den o půlnoci: <code class=\"bg-[var(--card-hover-bg)] px-1,5 py-0,5 zaoblené písmo-mono text-[0,9em] text-[#fb923c] border border-[var(--border-color) */ *]\">0\n<p class=\"mb-6 text-[var(--foreground)]\">Spouštět každých 15 minut: <code class=\"bg-[var(--card-hover-bg)] px-1,5 py-0,5 zaoblené písmo-mono text-[0,9em] text-[#fb923c] border border-[var(--/15 *)]\">*\n\n<p class=\"mb-6 text-[var(--foreground)]\">Potřebujete pomoc?K vizuální tvorbě výrazů použijte náš <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a>.",
+      "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * * command_to_run</code></pre>\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Příklady</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Spouštět každý den o půlnoci: <code class=\"bg-[var(--card-hover-bg)] px-1,5 py-0,5 zaoblené písmo-mono text-[0,9em] text-[#fb923c] border border-[var(--border-color) */ *]\">0\n<p class=\"mb-6 text-[var(--foreground)]\">Spouštět každých 15 minut: <code class=\"bg-[var(--card-hover-bg)] px-1,5 py-0,5 zaoblené písmo-mono text-[0,9em] text-[#fb923c] border border-[var(--/15 *)]\">*\n\n<p class=\"mb-6 text-[var(--foreground)]\">Potřebujete pomoc?K vizuální tvorbě výrazů použijte náš <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a>.",
       "block_4": "* * * * * command_to_run",
       "block_5": "Příklady",
       "block_6": "Run every 15 minutes: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Need help? Use our <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
+      "block_7": "Need help? Use our <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
     },
     "secure-password-storage-local": {
       "block_1": "Problém s cloudovými trezory",

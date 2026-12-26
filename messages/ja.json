@@ -1858,7 +1858,7 @@
       "block_4": "* * * * * 実行するコマンド",
       "block_5": "例",
       "block_6": "15分ごとに実行: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "助けが必要ですか？ <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cronジェネレーター</a>を使用して、視覚的に式を作成してください。"
+      "block_7": "助けが必要ですか？ <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cronジェネレーター</a>を使用して、視覚的に式を作成してください。"
     },
     "secure-password-storage-local": {
       "block_1": "クラウド保管庫の問題点",

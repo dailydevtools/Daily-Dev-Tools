@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * Command_to_run",
       "block_5": "أمثلة",
       "block_6": "تشغيل كل 15 دقيقة: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "هل تحتاج إلى مساعدة؟استخدم <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> لإنشاء التعبيرات بشكل مرئي."
+      "block_7": "هل تحتاج إلى مساعدة؟استخدم <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> لإنشاء التعبيرات بشكل مرئي."
     },
     "secure-password-storage-local": {
       "block_1": "مشكلة الخزائن السحابية",

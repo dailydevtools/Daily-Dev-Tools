@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * Command_to_run",
       "block_5": "उदाहरण",
       "block_6": "प्रत्येक 15 मिनट में चलाएँ: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 गोलाकार फ़ॉन्ट-मोनो text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "मदद चाहिए?अभिव्यक्ति को दृश्य रूप से बनाने के लिए हमारे <a href='/tools/cron-generator' class='text-[#fb923c] अंडरलाइन अंडरलाइन-ऑफसेट-4 होवर:टेक्स्ट-[#ea580c]'>क्रॉन जेनरेटर</a> का उपयोग करें।"
+      "block_7": "मदद चाहिए?अभिव्यक्ति को दृश्य रूप से बनाने के लिए हमारे <a href='/tools/crontab-generator' class='text-[#fb923c] अंडरलाइन अंडरलाइन-ऑफसेट-4 होवर:टेक्स्ट-[#ea580c]'>क्रॉन जेनरेटर</a> का उपयोग करें।"
     },
     "secure-password-storage-local": {
       "block_1": "क्लाउड वॉल्ट के साथ समस्या",

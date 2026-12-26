@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * lệnh_to_run",
       "block_5": "Ví dụ",
       "block_6": "Chạy 15 phút một lần: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 round-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Bạn cần trợ giúp?Sử dụng <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] gạch chân underline-offset-4 hover:text-[#ea580c]\">Trình tạo Cron</a> của chúng tôi để tạo biểu thức một cách trực quan."
+      "block_7": "Bạn cần trợ giúp?Sử dụng <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] gạch chân underline-offset-4 hover:text-[#ea580c]\">Trình tạo Cron</a> của chúng tôi để tạo biểu thức một cách trực quan."
     },
     "secure-password-storage-local": {
       "block_1": "Sự cố với Cloud Vaults",

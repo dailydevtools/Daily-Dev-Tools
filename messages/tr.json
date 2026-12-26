@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * command_to_run",
       "block_5": "Örnekler",
       "block_6": "Her 15 dakikada bir çalıştır: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Yardıma mı ihtiyacınız var?İfadeleri görsel olarak oluşturmak için <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Oluşturucumuzu</a> kullanın."
+      "block_7": "Yardıma mı ihtiyacınız var?İfadeleri görsel olarak oluşturmak için <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Oluşturucumuzu</a> kullanın."
     },
     "secure-password-storage-local": {
       "block_1": "Bulut Kasalarıyla İlgili Sorun",

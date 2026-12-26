@@ -1851,8 +1851,8 @@
       "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * *</co_to_ru\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Παραδείγματα</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Εκτέλεση κάθε μέρα τα μεσάνυχτα: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 στρογγυλεμένη γραμματοσειρά-μονό κείμενο-[0.9em] text-[#fb923c] border *-col->var*</code>",
       "block_4": "Παραδείγματα",
       "block_5": "Εκτέλεση κάθε 15 λεπτά: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 στρογγυλεμένη γραμματοσειρά-μονό κείμενο-[0.9em] text-[#fb923c] border *)*5*</code>",
-      "block_6": "Χρειάζεστε βοήθεια;Χρησιμοποιήστε το <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Γεννήτρια Cron</a> για να δημιουργήσετε εκφράσεις οπτικά.",
-      "block_7": "Need help? Use our <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
+      "block_6": "Χρειάζεστε βοήθεια;Χρησιμοποιήστε το <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Γεννήτρια Cron</a> για να δημιουργήσετε εκφράσεις οπτικά.",
+      "block_7": "Need help? Use our <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
     },
     "secure-password-storage-local": {
       "block_1": "Το πρόβλημα με τα Cloud Vaults",

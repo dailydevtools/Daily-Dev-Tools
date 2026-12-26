@@ -1,25 +1,20 @@
 import { useTranslations } from 'next-intl';
 
-export type BlockType = 'h2' | 'h3' | 'p' | 'ul' | 'pre';
-
-export interface ContentBlock {
-    type: BlockType;
-    key: string; // The translation key
-    data?: any; // For special blocks like lists or code
-}
+import type { BlogPost } from '../data';
 
 interface BlogPostContentProps {
     slug: string;
-    blocks: ContentBlock[];
+    blocks: BlogPost['blocks'];
 }
 
 export default function BlogPostContent({ slug, blocks }: BlogPostContentProps) {
-    const t = useTranslations(`BlogContent.${slug}`);
+    const t = useTranslations('BlogContent');
 
     return (
         <div className="text-lg leading-[1.8] text-[var(--foreground)]">
             {blocks.map((block, index) => {
-                const content = t.raw(block.key); // Use raw to allow inner HTML (like links)
+                // Raw keeps inner HTML such as links
+                const content = 'html' in block ? block.html : t.raw(`${slug}.${block.key}`);
 
                 switch (block.type) {
                     case 'h2':

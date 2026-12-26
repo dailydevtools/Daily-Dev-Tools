@@ -1865,7 +1865,7 @@
       "block_4": "* * * * * comando_para_ejecutar",
       "block_5": "Ejemplos",
       "block_6": "Ejecutar cada 15 minutos: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 fuente redondeada-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "¿Necesitas ayuda?Utilice nuestro <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generador Cron</a> para crear expresiones visualmente."
+      "block_7": "¿Necesitas ayuda?Utilice nuestro <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generador Cron</a> para crear expresiones visualmente."
     },
     "secure-password-storage-local": {
       "block_1": "El problema con Cloud Vaults",

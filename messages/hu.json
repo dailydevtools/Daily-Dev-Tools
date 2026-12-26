@@ -1848,11 +1848,11 @@
     "cron-job-scheduling": {
       "block_1": "A Cron 5 csillaga",
       "block_2": "Perc, Óra, Hónap, Hónap, Hét napja.Ennyi az egész.",
-      "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * * parancs_futtatása</code></pre>\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Példák</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Futtatás minden nap éjfélkor: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 kerekített font-mono text-[0.9em] text-[#fb923c] border-[color) *]</code> border-[color) *]</b>border-0\n<p class=\"mb-6 text-[var(--foreground)]\">Futtatás 15 percenként: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 kerekített font-mono text-[0.9em] text-[#fb923c] border border-[var(]--border/-1><p>)\n\n<p class=\"mb-6 text-[var(--foreground)]\">Segítségre van szüksége?Használja <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron generátorunkat</a> a kifejezések vizuális létrehozásához.",
+      "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * * parancs_futtatása</code></pre>\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Példák</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Futtatás minden nap éjfélkor: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 kerekített font-mono text-[0.9em] text-[#fb923c] border-[color) *]</code> border-[color) *]</b>border-0\n<p class=\"mb-6 text-[var(--foreground)]\">Futtatás 15 percenként: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 kerekített font-mono text-[0.9em] text-[#fb923c] border border-[var(]--border/-1><p>)\n\n<p class=\"mb-6 text-[var(--foreground)]\">Segítségre van szüksége?Használja <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron generátorunkat</a> a kifejezések vizuális létrehozásához.",
       "block_4": "* * * * * parancs_futtatása",
       "block_5": "Példák",
       "block_6": "Run every 15 minutes: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Need help? Use our <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
+      "block_7": "Need help? Use our <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
     },
     "secure-password-storage-local": {
       "block_1": "A felhőtárolókkal kapcsolatos probléma",

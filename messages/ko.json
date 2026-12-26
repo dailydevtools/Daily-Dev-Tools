@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * command_to_run",
       "block_5": "예",
       "block_6": "15분마다 실행: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 roundedfont-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "도움이 필요하신가요?<a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron 생성기</a>를 사용하여 표현식을 시각적으로 작성하세요."
+      "block_7": "도움이 필요하신가요?<a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron 생성기</a>를 사용하여 표현식을 시각적으로 작성하세요."
     },
     "secure-password-storage-local": {
       "block_1": "Cloud Vault 문제",

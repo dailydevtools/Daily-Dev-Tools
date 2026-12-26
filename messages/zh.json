@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * 运行命令",
       "block_5": "示例",
       "block_6": "每 15 分钟运行一次： <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "需要帮助吗？使用我们的 <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hide:text-[#ea580c]\">Cron Generator</a> 直观地构建表达式。"
+      "block_7": "需要帮助吗？使用我们的 <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hide:text-[#ea580c]\">Cron Generator</a> 直观地构建表达式。"
     },
     "secure-password-storage-local": {
       "block_1": "云保管库的问题",

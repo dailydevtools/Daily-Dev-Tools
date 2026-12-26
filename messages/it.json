@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * comando_da_eseguire",
       "block_5": "Esempi",
       "block_6": "Esegui ogni 15 minuti: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 round font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Hai bisogno di aiuto?Utilizza il nostro <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> per creare espressioni visive."
+      "block_7": "Hai bisogno di aiuto?Utilizza il nostro <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> per creare espressioni visive."
     },
     "secure-password-storage-local": {
       "block_1": "Il problema con Cloud Vault",

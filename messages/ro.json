@@ -1850,9 +1850,9 @@
       "block_2": "Minut, Ora, Ziua lunii, Luna, Ziua săptămânii.Asta este tot.",
       "block_3": "<code class=\"bg-transparent p-0 text-[var(--foreground)] border-none\">* * * * * command_to_run\n\n<h3 class=\"text-[22px] font-semibold text-[var(--title-color)] mt-8 mb-4\">Exemple</h3>\n<p class=\"mb-6 text-[var(--foreground)]\">Rulează în fiecare zi la miezul nopții: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var()*></*->\">0-color\n<p class=\"mb-6 text-[var(--foreground)]\">Rulează la fiecare 15 minute: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var() *-]\">*-/var() *-->*</code>",
       "block_4": "Exemple",
-      "block_5": "Aveți nevoie de ajutor?Utilizați <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generatorul Cron</a> pentru a crea expresii vizual.",
+      "block_5": "Aveți nevoie de ajutor?Utilizați <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generatorul Cron</a> pentru a crea expresii vizual.",
       "block_6": "Run every 15 minutes: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Need help? Use our <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
+      "block_7": "Need help? Use our <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a> to build expressions visually."
     },
     "secure-password-storage-local": {
       "block_1": "Problema cu Cloud Vaults",

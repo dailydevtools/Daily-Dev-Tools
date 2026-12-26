@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * command_to_run",
       "block_5": "Приклади",
       "block_6": "Виконувати кожні 15 хвилин: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 rounded font-mono text-[0.9em] text-[#fb923c] border border-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Потрібна допомога?Використовуйте наш <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a>, щоб візуально створювати вирази."
+      "block_7": "Потрібна допомога?Використовуйте наш <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Cron Generator</a>, щоб візуально створювати вирази."
     },
     "secure-password-storage-local": {
       "block_1": "Проблема з хмарними сховищами",

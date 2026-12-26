@@ -1852,7 +1852,7 @@
       "block_4": "* * * * * Command_to_run",
       "block_5": "Przykłady",
       "block_6": "Uruchamiaj co 15 minut: <code class=\"bg-[var(--card-hover-bg)] px-1.5 py-0.5 zaokrąglona czcionka-mono tekst-[0.9em] tekst-[#fb923c] obramowanie obramowanie-[var(--border-color)]\">*/15 * * * *</code>",
-      "block_7": "Potrzebujesz pomocy?Skorzystaj z naszego <a href=\"/tools/cron-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generatora Cron</a>, aby wizualnie tworzyć wyrażenia."
+      "block_7": "Potrzebujesz pomocy?Skorzystaj z naszego <a href=\"/tools/crontab-generator\" class=\"text-[#fb923c] underline underline-offset-4 hover:text-[#ea580c]\">Generatora Cron</a>, aby wizualnie tworzyć wyrażenia."
     },
     "secure-password-storage-local": {
       "block_1": "Problem z Cloud Vaults",
